@@ -10,12 +10,12 @@ export default function About({ setPage }) {
         <div className="terminal" style={{ maxWidth: 560, marginBottom: "2rem" }}>
           <p className="terminal-prompt">whoami</p>
           <p style={{ color: "var(--text-dim)", marginTop: "0.5rem" }}>
-            Software Engineer <span className="green">@</span> Booz Allen Hamilton
+            Senior Software Engineer <span className="green">@</span> Booz Allen Hamilton
           </p>
           <p className="terminal-prompt" style={{ marginTop: "1rem" }}>cat about.txt</p>
           <p style={{ color: "var(--text-dim)", marginTop: "0.5rem", lineHeight: 1.8 }}>
-            6+ years building production systems. CS grad from Utica University.
-            I build backend services with Java and .NET and use React to bring them to the web.
+            8+ years building production systems. CS grad from Utica University.
+            I build APIs and data platforms with C#, .NET Core, SQL Server, and Azure.
             Currently targeting <span className="green">Principal Software Engineer</span>.
           </p>
         </div>
@@ -27,9 +27,9 @@ export default function About({ setPage }) {
 
       <div className="grid-2 stats" style={{ marginBottom: "3rem" }}>
         {[
-          { label: "Years Experience", value: "6+",         color: "var(--green)" },
-          { label: "Current Role",     value: "SWE II",     color: "var(--blue)" },
-          { label: "Certifications",   value: "AWS + Sec+", color: "var(--purple)" },
+          { label: "Years Experience", value: "8+",         color: "var(--green)" },
+          { label: "Current Role",     value: "Senior SWE",     color: "var(--blue)" },
+          { label: "Certifications",   value: "3 earned", color: "var(--purple)" },
           { label: "Target Role",      value: "Principal",  color: "var(--green)" },
         ].map(s => (
           <div className="card" key={s.label}>
