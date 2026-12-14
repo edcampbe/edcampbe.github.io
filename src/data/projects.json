@@ -14,6 +14,19 @@
     "github": "https://github.com/edcampbe/Portfolio-Kubernetes"
   },
   {
+    "id": 8,
+    "name": "TL War Board",
+    "description": "A Throne and Liberty guild planner. Search party assignments, highlight roles, and spot open slots or missing Seekers across the roster.",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "JSON"
+    ],
+    "status": "Live",
+    "demo": "/TL-War-Board/"
+  },
+  {
     "id": 5,
     "name": "shinobi-mmo",
     "description": "I’m designing an original multiplayer RPG where players customize techniques, join villages, and compete for territory. I’m working out the combat rules and balance before choosing an engine.",

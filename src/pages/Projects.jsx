@@ -1,7 +1,7 @@
 import projects from "../data/projects.json";
 
 
-const statusColor = { "Planned": "var(--purple)", "Local demo": "var(--green)", "In Progress": "var(--blue)", "Archived": "var(--text-dim)" };
+const statusColor = { "Live": "var(--green)", "Planned": "var(--purple)", "Local demo": "var(--green)", "In Progress": "var(--blue)", "Archived": "var(--text-dim)" };
 
 export default function Projects() {
 
@@ -20,8 +20,9 @@ export default function Projects() {
             </div>
             <p style={{ fontSize: "0.82rem", color: "var(--text-dim)", lineHeight: 1.6 }}>{p.description}</p>
             <div style={{ marginTop: "auto" }}>{p.stack.map(t => <span className="tag" key={t}>{t}</span>)}</div>
-            {(p.github || p.swagger) && (
+            {(p.github || p.swagger || p.demo) && (
               <div style={{ display: "flex", gap: "0.75rem 1.25rem", flexWrap: "wrap", fontSize: "0.8rem" }}>
+                {p.demo && <a className="green" href={p.demo} target="_blank" rel="noreferrer">Open party board ↗</a>}
                 {p.github && <a className="green" href={p.github} target="_blank" rel="noreferrer" aria-label={p.name + " repository"}>View repository ↗</a>}
                 {p.swagger && <a className="green" href={p.swagger} target="_blank" rel="noreferrer">Open Swagger UI ↗</a>}
               </div>

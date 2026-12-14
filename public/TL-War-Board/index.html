@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Optimized Party Board — Throne and Liberty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="title">
+    <h1>Optimized Party Board</h1>
+    <p id="summary">Loading roster…</p>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<div class="controls">
+  <span style="font-size:12px;color:var(--faint);font-weight:600;margin-right:2px">Highlight</span>
+  <button class="chip" data-role="tank"><span class="dot"></span>Tanks</button>
+  <button class="chip" data-role="heal"><span class="dot"></span>Healers</button>
+  <button class="chip" data-role="dps"><span class="dot"></span>DPS</button>
+  <span class="sep"></span>
+  <button class="fbtn active" data-filter="all">All</button>
+  <button class="fbtn" data-filter="locked">Locked</button>
+  <button class="fbtn" data-filter="proposed">Proposed</button>
+  <span class="keys">
+    <span class="k"><span class="lockmark">◆</span> locked</span>
+    <span class="k"><span class="propmark">◆</span> proposed</span>
+  </span>
+</div>
+
+<div class="toolbar">
+  <input id="search" type="search" aria-label="Search roster" placeholder="Find a player, class or party">
+  <span id="count" aria-live="polite"></span>
+  <button id="download">Save JSON</button>
+  <button id="load">Load JSON</button>
+  <input id="file" type="file" accept=".json,application/json" hidden>
+</div>
+<div role="alert" id="error" hidden></div>
+<div class="grid" id="grid"></div>
+
+<aside class="note" id="note" hidden></aside>
+<footer>Choose a role to highlight it across the board. Load JSON previews a file on this device without changing the saved roster.</footer>
+<script src="board.js"></script>
+</body>
+</html>
