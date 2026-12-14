@@ -16,7 +16,6 @@ export default function About({ setPage }) {
           <p style={{ color: "var(--text-dim)", marginTop: "0.5rem", lineHeight: 1.8 }}>
             8+ years building production systems. CS grad from Utica University.
             I build APIs and data platforms with C#, .NET Core, SQL Server, and Azure.
-            Currently targeting <span className="green">Principal Software Engineer</span>.
           </p>
         </div>
         <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
@@ -25,15 +24,14 @@ export default function About({ setPage }) {
         </div>
       </div>
 
-      <div className="grid-2 stats" style={{ marginBottom: "3rem" }}>
+      <div className="grid-2 stats" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 260px), 1fr))", marginBottom: "3rem" }}>
         {[
           { label: "Years Experience", value: "8+",         color: "var(--green)" },
-          { label: "Current Role",     value: "Senior SWE",     color: "var(--blue)" },
+          { label: "Current Role",     value: "Senior Software Engineer / SWE 3",     color: "var(--blue)" },
           { label: "Certifications",   value: "3 earned", color: "var(--purple)" },
-          { label: "Target Role",      value: "Principal",  color: "var(--green)" },
         ].map(s => (
           <div className="card" key={s.label}>
-            <p style={{ fontSize: "1.75rem", fontWeight: 700, color: s.color, fontFamily: "var(--font-sans)" }}>{s.value}</p>
+            <p style={{ fontSize: s.label === "Current Role" ? "1.25rem" : "1.75rem", fontWeight: 700, color: s.color, fontFamily: "var(--font-sans)" }}>{s.value}</p>
             <p style={{ fontSize: "0.75rem", color: "var(--text-dim)", marginTop: "0.25rem", letterSpacing: "0.1em" }}>{s.label.toUpperCase()}</p>
           </div>
         ))}
