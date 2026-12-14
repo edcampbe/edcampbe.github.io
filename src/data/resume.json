@@ -35,18 +35,21 @@
   "certifications": [
     {
       "id": 1,
-      "name": "CompTIA Security+",
+      "name": "Microsoft Certified: Azure Fundamentals",
+      "issued": "Feb 2025",
       "status": "Completed"
     },
     {
       "id": 2,
-      "name": "AWS Cloud Practitioner",
+      "name": "AWS Certified Cloud Practitioner",
+      "issued": "Mar 2026",
       "status": "Completed"
     },
     {
       "id": 3,
-      "name": "AZ-900 Azure Fundamentals",
-      "status": "In Progress"
+      "name": "CompTIA Security+",
+      "issued": "Jan 2026",
+      "status": "Completed"
     },
     {
       "id": 4,
@@ -62,6 +65,19 @@
       "id": 6,
       "name": "CKAD",
       "status": "Planned"
+    }
+  ],
+  "summary": "I’m a backend software engineer with over six years of experience building secure software systems.",
+  "projects": [
+    {
+      "name": "Microsoft Dynamics GP integration",
+      "period": "Dec 2020 — Feb 2021",
+      "description": "I built web services that connected Microsoft Dynamics GP to internal systems and used XML serialization to exchange data with SQL Server."
+    },
+    {
+      "name": "Stock market simulator",
+      "period": "Sep 2015 — May 2016",
+      "description": "I built a stock market simulation app in Android Studio and wrote the backend logic to process market data."
     }
   ]
 }
