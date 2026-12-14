@@ -1,0 +1,67 @@
+{
+  "experience": [
+    {
+      "id": 1,
+      "company": "Booz Allen Hamilton",
+      "role": "Software Engineer II",
+      "period": "2024 — Present",
+      "location": "Syracuse, NY (Remote)",
+      "bullets": [
+        "Contracted through Teksystems on federal software delivery projects",
+        "Driving cloud-native adoption and AWS architecture design"
+      ]
+    },
+    {
+      "id": 2,
+      "company": "ASG Inc.",
+      "role": "Software Engineer",
+      "period": "2018 — 2024",
+      "location": "Syracuse, NY",
+      "bullets": [
+        "Built three major production systems from scratch over six years",
+        "Full stack delivery across Java, .NET, and React",
+        "Led greenfield projects end-to-end from architecture to deployment"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "institution": "Utica University",
+      "degree": "B.S. Computer Science",
+      "year": "December 2016"
+    }
+  ],
+  "certifications": [
+    {
+      "id": 1,
+      "name": "CompTIA Security+",
+      "status": "Completed"
+    },
+    {
+      "id": 2,
+      "name": "AWS Cloud Practitioner",
+      "status": "Completed"
+    },
+    {
+      "id": 3,
+      "name": "AZ-900 Azure Fundamentals",
+      "status": "In Progress"
+    },
+    {
+      "id": 4,
+      "name": "AWS Developer Associate",
+      "status": "Planned"
+    },
+    {
+      "id": 5,
+      "name": "AWS Solutions Architect Associate",
+      "status": "Planned"
+    },
+    {
+      "id": 6,
+      "name": "CKAD",
+      "status": "Planned"
+    }
+  ]
+}

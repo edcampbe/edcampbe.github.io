@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "category": "Languages",
+    "name": "Java",
+    "level": 90
+  },
+  {
+    "id": 2,
+    "category": "Languages",
+    "name": "Python",
+    "level": 85
+  },
+  {
+    "id": 3,
+    "category": "Languages",
+    "name": "TypeScript",
+    "level": 75
+  },
+  {
+    "id": 4,
+    "category": "Languages",
+    "name": "C# / .NET",
+    "level": 80
+  },
+  {
+    "id": 5,
+    "category": "Backend",
+    "name": "Spring Boot",
+    "level": 90
+  },
+  {
+    "id": 6,
+    "category": "Backend",
+    "name": "FastAPI",
+    "level": 80
+  },
+  {
+    "id": 7,
+    "category": "Backend",
+    "name": "REST APIs",
+    "level": 92
+  },
+  {
+    "id": 8,
+    "category": "Frontend",
+    "name": "React",
+    "level": 78
+  },
+  {
+    "id": 9,
+    "category": "Cloud & DevOps",
+    "name": "AWS",
+    "level": 70
+  },
+  {
+    "id": 10,
+    "category": "Cloud & DevOps",
+    "name": "Kubernetes",
+    "level": 65
+  },
+  {
+    "id": 11,
+    "category": "Cloud & DevOps",
+    "name": "OpenTofu",
+    "level": 60
+  },
+  {
+    "id": 12,
+    "category": "Databases",
+    "name": "PostgreSQL",
+    "level": 85
+  },
+  {
+    "id": 13,
+    "category": "Databases",
+    "name": "Redis",
+    "level": 70
+  },
+  {
+    "id": 14,
+    "category": "Databases",
+    "name": "MSSQL",
+    "level": 80
+  }
+]
