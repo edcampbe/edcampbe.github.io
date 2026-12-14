@@ -3,24 +3,59 @@
     {
       "id": 1,
       "company": "Booz Allen Hamilton",
-      "role": "Software Engineer II",
-      "period": "2024 — Present",
-      "location": "Syracuse, NY (Remote)",
+      "role": "Senior Software Engineer",
+      "period": "Dec 2025 — Present",
+      "location": "Hybrid",
       "bullets": [
-        "Contracted through Teksystems on federal software delivery projects",
-        "Driving cloud-native adoption and AWS architecture design"
+        "Lead the Linux deployment of the 3DX platform and prepare it for containerization with Rancher.",
+        "Refactored the installer and wrote onboarding guides for new engineers. The team adopted my proposal to improve installation reliability.",
+        "Help build an air-gapped environment using Terraform, Kubernetes, AWS, and Rancher."
       ]
     },
     {
       "id": 2,
-      "company": "ASG Inc.",
-      "role": "Software Engineer",
-      "period": "2018 — 2024",
-      "location": "Syracuse, NY",
+      "company": "ASG",
+      "role": "Senior Software Engineer",
+      "period": "Nov 2021 — Sep 2025",
+      "location": "New Jersey · Remote",
       "bullets": [
-        "Built three major production systems from scratch over six years",
-        "Full stack delivery across Java, .NET, and React",
-        "Led greenfield projects end-to-end from architecture to deployment"
+        "Led five engineers across three enterprise projects, overseeing architecture, sprint planning, code reviews, and mentoring.",
+        "Designed and launched Tide, a fiber installation platform for Verizon. Its data layer handled 2–3 million locations and 20,000–30,000 daily transactions.",
+        "Reduced query latency by 70% with targeted indexes and read replicas.",
+        "Automated builds and deployments with Azure DevOps, cutting the process from two hours to under ten minutes."
+      ]
+    },
+    {
+      "id": 3,
+      "company": "Trenton Technology Inc.",
+      "role": "Software Engineer",
+      "period": "Sep 2019 — Nov 2021",
+      "location": "Utica–Rome Area",
+      "bullets": [
+        "Led the migration of legacy manufacturing software from VBScript to C#.",
+        "Built a fuzzy matching tool for UrSys that flagged possible errors in parts lists and suggested corrections against inventory records.",
+        "Reviewed code and mentored newer engineers on a nine-person team."
+      ]
+    },
+    {
+      "id": 4,
+      "company": "Geek Squad",
+      "role": "Technical Support",
+      "period": "Nov 2016 — Nov 2018",
+      "location": "In store",
+      "bullets": [
+        "Diagnosed hardware, software, and networking issues and performed Apple-certified iPhone repairs.",
+        "Automated diagnostic checks with Python so technicians could run a full scan without stepping through each prompt."
+      ]
+    },
+    {
+      "id": 5,
+      "company": "Utica University",
+      "role": "Information Technology Specialist Intern",
+      "period": "Jan 2013 — Dec 2016",
+      "location": "",
+      "bullets": [
+        "Helped students, faculty, and staff resolve hardware and software problems and supported campus network maintenance."
       ]
     }
   ],
@@ -67,7 +102,7 @@
       "status": "Planned"
     }
   ],
-  "summary": "I’m a backend software engineer with over six years of experience building secure software systems.",
+  "summary": "I’m a senior software engineer with 8+ years of experience building backend systems. I work primarily with C#, .NET Core, SQL Server, and Azure, from designing REST APIs and databases to deploying cloud applications.",
   "projects": [
     {
       "name": "Microsoft Dynamics GP integration",
