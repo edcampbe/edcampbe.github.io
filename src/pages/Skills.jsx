@@ -4,7 +4,12 @@ import skills from "../data/skills.json";
 export default function Skills() {
 
 
-  const categories = [...new Set(skills.map(s => s.category))];
+  const rated = skills.filter(skill => Number.isFinite(skill.level));
+  const categories = [...new Set(rated.map(skill => skill.category))];
+  const groups = skills.reduce((result, skill) => {
+    if (!Number.isFinite(skill.level)) (result[skill.category] ??= []).push(skill);
+    return result;
+  }, {});
 
   return (
     <section>
@@ -16,7 +21,7 @@ export default function Skills() {
           <div key={cat}>
             <p style={{ fontSize: "0.72rem", color: "var(--green)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "1rem" }}>{cat}</p>
             <div className="grid-2">
-              {skills.filter(s => s.category === cat).map(s => (
+              {rated.filter(s => s.category === cat).map(s => (
                 <div key={s.id}>
                   <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "0.35rem" }}>
                     <span style={{ fontSize: "0.82rem" }}>{s.name}</span>
@@ -29,6 +34,15 @@ export default function Skills() {
               ))}
             </div>
           </div>
+        ))}
+      </div>
+      <h3 className="section-title" style={{ margin: "3rem 0 1.5rem", fontSize: "1.65rem" }}>Tools &amp; practices</h3>
+      <div className="grid-2">
+        {Object.entries(groups).map(([category, items]) => (
+          <article className="card" key={category}>
+            <h4 style={{ marginBottom: "0.85rem" }}>{category}</h4>
+            {items.map(item => <span className="tag" key={item.id}>{item.name}</span>)}
+          </article>
         ))}
       </div>
     </section>

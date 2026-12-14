@@ -171,3 +171,15 @@ header,footer,.print,body:before {display:none!important}
 .card {break-inside:avoid}
 .main {padding:0}
 }
+
+.stats .card {display:flex;flex-direction:column;justify-content:center}
+.stats .badge-case {padding:1rem;align-items:center;gap:.65rem}
+.badges {display:flex;justify-content:space-evenly;width:100%;max-width:300px}
+.badges figure {margin:0;text-align:center}
+.badges svg {display:block;width:3.35rem;filter:drop-shadow(0 3px 3px #0008)}
+.badges figcaption {font:600 .7rem var(--font-mono);margin-top:.3rem}
+.badge-case .section-label {color:var(--text-dim);letter-spacing:.1em}
+@media (prefers-reduced-motion:no-preference) {
+  .badges svg {transition:transform .2s}
+  .badges figure:hover svg {transform:translateY(-3px) rotate(5deg)}
+}

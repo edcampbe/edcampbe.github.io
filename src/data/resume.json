@@ -118,6 +118,11 @@
   "summary": "I’m a senior software engineer with 8+ years of experience building backend systems. I work primarily with C#, .NET Core, SQL Server, and Azure, from designing REST APIs and databases to deploying cloud applications.",
   "projects": [
     {
+      "name": "HaulerBox",
+      "period": "Go · Hauler · Skopeo",
+      "description": "I built a Go web interface that packages Hauler and Skopeo in a container. Users can move images between registries and create portable Hauler bundles without running CLI commands."
+    },
+    {
       "name": "TIDE",
       "period": "ASG · Fiber installation management",
       "description": "I designed and shipped a platform for Verizon that tracked 2–3 million fiber installation locations. It supported 300 internal users and processed 20,000–30,000 transactions a day."

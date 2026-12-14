@@ -14,6 +14,30 @@
     "github": "https://github.com/edcampbe/Portfolio-Kubernetes"
   },
   {
+    "id": 5,
+    "name": "shinobi-mmo",
+    "description": "I’m designing an original multiplayer RPG where players customize techniques, join villages, and compete for territory. I’m working out the combat rules and balance before choosing an engine.",
+    "stack": [
+      "Game design",
+      "Combat systems",
+      "Balancing"
+    ],
+    "status": "In Progress",
+    "github": ""
+  },
+  {
+    "id": 6,
+    "name": "TL-Theorycrafting",
+    "description": "I built a command-line stat engine for Throne and Liberty. It evaluates gear against a set of rules so players can compare builds and see which stat targets they meet.",
+    "stack": [
+      "TypeScript",
+      "Node.js",
+      "CLI"
+    ],
+    "status": "In Progress",
+    "github": ""
+  },
+  {
     "id": 1,
     "name": "AI Stock Screener",
     "description": "Fundamental + technical stock screener using P/E, RSI, moving averages, and volume trend analysis.",
@@ -52,4 +76,3 @@
     "github": ""
   }
 ]
-
