@@ -2,271 +2,13 @@
   "parties": [
     {
       "id": "P1",
-      "name": "Capture Party",
-      "type": "Capture / Objective",
+      "name": "Cap/CC Grav",
+      "type": "Capture / Crowd control",
       "status": "proposed",
       "capacity": 6,
       "members": [
         {
-          "name": "MEW",
-          "class": "Steelheart",
-          "role": "tank",
-          "weapons": [
-            "SnS",
-            "Spear"
-          ]
-        },
-        {
-          "name": "Bow剣",
-          "class": "Steelheart",
-          "role": "tank",
-          "weapons": [
-            "SnS",
-            "Spear"
-          ]
-        },
-        {
-          "name": "Evilgardener",
-          "class": "Juggernaut",
-          "role": "tank",
-          "weapons": [
-            "Gaunt",
-            "SnS"
-          ]
-        },
-        {
-          "name": "Teriyaki",
-          "class": "Oracle",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": "Talong",
-          "class": "Oracle",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": null,
-          "class": "Seeker — needs bench Seeker",
-          "role": "heal",
-          "weapons": []
-        }
-      ]
-    },
-    {
-      "id": "P2",
-      "name": "Makki's Spellblades",
-      "type": "Standard T1 · Spellblade",
-      "status": "proposed",
-      "capacity": 6,
-      "members": [
-        {
-          "name": "Jam",
-          "class": "Ranger · Blood Devo",
-          "role": "tank",
-          "weapons": [
-            "GS",
-            "Bow"
-          ]
-        },
-        {
-          "name": "Makki",
-          "class": "Spellblade",
-          "role": "dps",
-          "weapons": [
-            "Dag",
-            "Staff"
-          ]
-        },
-        {
-          "name": "JohnJacob",
-          "class": "Spellblade",
-          "role": "dps",
-          "weapons": [
-            "Dag",
-            "Staff"
-          ]
-        },
-        {
-          "name": "Valmorah2.1",
-          "class": "Oracle",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": "Lyl",
-          "class": "Oracle",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": "Siboney",
-          "class": "Seeker",
-          "role": "heal",
-          "weapons": [
-            "Bow",
-            "Wand"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "P3",
-      "name": "Tofu Spellblades",
-      "type": "Standard T1 · Spellblade",
-      "status": "locked",
-      "capacity": 6,
-      "members": [
-        {
-          "name": "Smoshton",
-          "class": "Crusader",
-          "role": "tank",
-          "weapons": [
-            "GS",
-            "SnS"
-          ]
-        },
-        {
-          "name": "krzyy",
-          "class": "Spellblade",
-          "role": "dps",
-          "weapons": [
-            "Dag",
-            "Staff"
-          ]
-        },
-        {
-          "name": "tofu",
-          "class": "Spellblade",
-          "role": "dps",
-          "weapons": [
-            "Dag",
-            "Staff"
-          ]
-        },
-        {
-          "name": "enoki·",
-          "class": "Oracle",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": "HollowRx",
-          "class": "Oracle",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": "Hangle",
-          "class": "Seeker",
-          "role": "heal",
-          "weapons": [
-            "Bow",
-            "Wand"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "P4",
-      "name": "Many Enigmas",
-      "type": "Standard T1 · Magic",
-      "status": "proposed",
-      "capacity": 6,
-      "members": [
-        {
-          "name": "Steelio",
-          "class": "Crusader · Blood Devo",
-          "role": "tank",
-          "weapons": [
-            "GS",
-            "SnS"
-          ]
-        },
-        {
-          "name": "DragonOfMany",
-          "class": "Enigma",
-          "role": "dps",
-          "weapons": [
-            "Staff",
-            "Orb"
-          ]
-        },
-        {
-          "name": "slowdecay",
-          "class": "Enigma",
-          "role": "dps",
-          "weapons": [
-            "Staff",
-            "Orb"
-          ]
-        },
-        {
-          "name": "dboost",
-          "class": "Oracle",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": "Mnoe",
-          "class": "Oracle",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": "LiquidZod",
-          "class": "Seeker",
-          "role": "heal",
-          "weapons": [
-            "Bow",
-            "Wand"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "P5",
-      "name": "Spinner",
-      "type": "Spinner",
-      "status": "locked",
-      "capacity": 6,
-      "members": [
-        {
-          "name": "Dodge天",
-          "class": "Crusader",
-          "role": "tank",
-          "weapons": [
-            "GS",
-            "SnS"
-          ]
-        },
-        {
-          "name": "Pukei",
+          "name": "Hattski",
           "class": "Berserker",
           "role": "tank",
           "weapons": [
@@ -274,174 +16,6 @@
             "Dag"
           ]
         },
-        {
-          "name": "Beru",
-          "class": "Raider",
-          "role": "dps",
-          "weapons": [
-            "SnS",
-            "Xbow"
-          ]
-        },
-        {
-          "name": "Delirax",
-          "class": "Raider",
-          "role": "dps",
-          "weapons": [
-            "SnS",
-            "Xbow"
-          ]
-        },
-        {
-          "name": "Raveツ",
-          "class": "Oracle · moved from P6",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": "Skilletos",
-          "class": "Seeker",
-          "role": "heal",
-          "weapons": [
-            "Bow",
-            "Wand"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "P6",
-      "name": "Levi's ShadowDancers",
-      "type": "Standard T2 · Shadowdancer",
-      "status": "proposed",
-      "capacity": 6,
-      "members": [
-        {
-          "name": "Lagabodini",
-          "class": "Crusader · Blood Devo",
-          "role": "tank",
-          "weapons": [
-            "GS",
-            "SnS"
-          ]
-        },
-        {
-          "name": "Teejay",
-          "class": "Shadowdancer",
-          "role": "dps",
-          "weapons": [
-            "Dag",
-            "Spear"
-          ]
-        },
-        {
-          "name": "Levi",
-          "class": "Shadowdancer",
-          "role": "dps",
-          "weapons": [
-            "Dag",
-            "Spear"
-          ]
-        },
-        {
-          "name": "Downlow",
-          "class": "Shadowdancer",
-          "role": "dps",
-          "weapons": [
-            "Dag",
-            "Spear"
-          ]
-        },
-        {
-          "name": "Plumbercrak",
-          "class": "Oracle",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": "Kizmett",
-          "class": "Seeker",
-          "role": "heal",
-          "weapons": [
-            "Bow",
-            "Wand"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "P7",
-      "name": "Flex / Bruiser",
-      "type": "Flex · bruiser DPS",
-      "status": "proposed",
-      "capacity": 6,
-      "members": [
-        {
-          "name": "Natalia",
-          "class": "Crusader · Blood Devo",
-          "role": "tank",
-          "weapons": [
-            "GS",
-            "SnS"
-          ]
-        },
-        {
-          "name": "Joker",
-          "class": "Gladiator",
-          "role": "dps",
-          "weapons": [
-            "GS",
-            "Spear"
-          ]
-        },
-        {
-          "name": "s000p",
-          "class": "Crusader (DPS)",
-          "role": "dps",
-          "weapons": [
-            "GS",
-            "SnS"
-          ]
-        },
-        {
-          "name": "bonkeyjojo",
-          "class": "DPS · class assumed",
-          "role": "dps",
-          "weapons": []
-        },
-        {
-          "name": "Lahmira",
-          "class": "Oracle · assumed",
-          "role": "heal",
-          "weapons": [
-            "Wand",
-            "Orb"
-          ]
-        },
-        {
-          "name": "炎卄o一0卄炎",
-          "class": "Seeker · assumed 9th",
-          "role": "heal",
-          "weapons": [
-            "Bow",
-            "Wand"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "P8",
-      "name": "Capture Wall",
-      "type": "Capture · Seeker-starved",
-      "status": "proposed",
-      "capacity": 6,
-      "members": [
         {
           "name": "Madz",
           "class": "Warden",
@@ -452,70 +26,160 @@
           ]
         },
         {
-          "name": "BiggyPiggy",
-          "class": "Tank · class assumed",
+          "name": "Oreooz",
+          "class": "Crusader",
           "role": "tank",
-          "weapons": []
-        },
-        {
-          "name": "G00GLY",
-          "class": "Tank · class assumed",
-          "role": "tank",
-          "weapons": []
-        },
-        {
-          "name": "Thallen",
-          "class": "DPS · class assumed",
-          "role": "dps",
-          "weapons": []
-        },
-        {
-          "name": "KoeKaine",
-          "class": "Oracle · assumed",
-          "role": "heal",
           "weapons": [
-            "Wand",
-            "Orb"
+            "SnS",
+            "GS"
           ]
         },
         {
-          "name": "Zubats",
-          "class": "Oracle · assumed",
+          "name": "Cyberious",
+          "class": "Crusader",
+          "role": "tank",
+          "weapons": [
+            "SnS",
+            "GS"
+          ]
+        },
+        {
+          "name": "YUNOGASAI",
+          "class": "Oracle",
+          "role": "heal",
+          "weapons": [
+            "Orb",
+            "Wand"
+          ]
+        },
+        {
+          "name": "Lahmira",
+          "class": "Seeker",
           "role": "heal",
           "weapons": [
             "Wand",
-            "Orb"
+            "Bow"
           ]
         }
       ]
     },
     {
-      "id": "P9",
-      "name": "Sprayer",
-      "type": "Sprayer · under-filled",
-      "status": "locked",
+      "id": "P2",
+      "name": "Pred 1",
+      "type": "Predator",
+      "status": "proposed",
       "capacity": 6,
       "members": [
         {
-          "name": "Achpain",
-          "class": "Berserker",
+          "name": "Martiviel",
+          "class": "Crusader",
           "role": "tank",
           "weapons": [
             "SnS",
-            "Dag"
+            "GS"
           ]
         },
         {
-          "name": "Tozenji",
-          "class": "Scout",
-          "role": "dps",
+          "name": "Lynne(:",
+          "class": "Seeker",
+          "role": "heal",
           "weapons": [
-            "Xbow",
+            "Wand",
             "Bow"
           ]
         },
         {
-          "name": "AyaMarshmellow",
+          "name": "HollowRx",
+          "class": "Oracle",
+          "role": "heal",
+          "weapons": [
+            "Orb",
+            "Wand"
+          ]
+        },
+        {
+          "name": "Ink",
+          "class": "Predator",
+          "role": "dps",
+          "weapons": [
+            "Gaunt",
+            "Dag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Pred 2",
+      "type": "Predator",
+      "status": "proposed",
+      "capacity": 6,
+      "members": [
+        {
+          "name": "Clout",
+          "class": "Crusader",
+          "role": "tank",
+          "weapons": [
+            "SnS",
+            "GS"
+          ]
+        },
+        {
+          "name": "Disbound",
+          "class": "Oracle",
+          "role": "heal",
+          "weapons": [
+            "Orb",
+            "Wand"
+          ]
+        },
+        {
+          "name": "Ashidra和",
+          "class": "Seeker",
+          "role": "heal",
+          "weapons": [
+            "Bow",
+            "Wand"
+          ]
+        },
+        {
+          "name": "Teejay",
+          "class": "Predator",
+          "role": "dps",
+          "weapons": [
+            "Gaunt",
+            "Dag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "Pred 3",
+      "type": "Predator",
+      "status": "proposed",
+      "capacity": 6,
+      "members": [
+        {
+          "name": "Lagabodini",
+          "class": "Crusader",
+          "role": "tank",
+          "weapons": [
+            "SnS",
+            "GS"
+          ]
+        },
+        {
+          "name": "RukaBabymonster",
+          "class": "Seeker",
+          "role": "heal",
+          "weapons": [
+            "Wand",
+            "Bow"
+          ]
+        },
+        {
+          "name": "Kresos",
           "class": "Oracle",
           "role": "heal",
           "weapons": [
@@ -524,66 +188,219 @@
           ]
         },
         {
-          "name": null,
-          "class": "Seeker — mandatory healer",
-          "role": "heal",
-          "weapons": []
-        },
-        {
-          "name": null,
-          "class": "Scout — 2nd sprayer DPS (recruit)",
+          "name": "Joker",
+          "class": "Predator",
           "role": "dps",
-          "weapons": []
-        },
-        {
-          "name": null,
-          "class": "CC Bot — Gauntlet/SnS or GS",
-          "role": "dps",
-          "weapons": []
+          "weapons": [
+            "Gaunt",
+            "Dag"
+          ]
         }
       ]
     },
     {
-      "id": "P10",
-      "name": "Killsquad Alpha",
-      "type": "Kill Squad",
-      "status": "locked",
+      "id": "P5",
+      "name": "Spray 1",
+      "type": "Sprayer",
+      "status": "proposed",
       "capacity": 6,
       "members": [
         {
-          "name": "Writer",
-          "class": "Juggernaut",
+          "name": "Doomcky",
+          "class": "Crusader",
           "role": "tank",
           "weapons": [
-            "Gaunt",
-            "SnS"
+            "SnS",
+            "GS"
           ]
         },
         {
-          "name": "FaytCrus",
-          "class": "Ravager",
-          "role": "dps",
+          "name": "ZypherStorm",
+          "class": "Oracle",
+          "role": "heal",
           "weapons": [
-            "GS",
-            "Dag"
+            "Orb",
+            "Wand"
           ]
         },
         {
-          "name": "RealityGaming",
-          "class": "Ravager · was Glad",
-          "role": "dps",
+          "name": "Tinuviel .",
+          "class": "Seeker",
+          "role": "heal",
           "weapons": [
-            "GS",
-            "Dag"
+            "Bow",
+            "Wand"
           ]
         },
         {
-          "name": "Armadyi",
-          "class": "Scorpion",
+          "name": "Armadyl",
+          "class": "Oracle",
+          "role": "heal",
+          "weapons": [
+            "Wand",
+            "Orb"
+          ]
+        },
+        {
+          "name": "hzrd",
+          "class": "Scout",
           "role": "dps",
           "weapons": [
-            "Dag",
+            "Bow",
             "Xbow"
+          ]
+        },
+        {
+          "name": "IcHavok",
+          "class": "Scout",
+          "role": "dps",
+          "weapons": [
+            "Bow",
+            "Xbow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6",
+      "name": "Magic 1",
+      "type": "Magic",
+      "status": "proposed",
+      "capacity": 6,
+      "members": [
+        {
+          "name": "Pukei",
+          "class": "Crusader",
+          "role": "tank",
+          "weapons": [
+            "SnS",
+            "GS"
+          ]
+        },
+        {
+          "name": "HemiOG_2",
+          "class": "Warden",
+          "role": "tank",
+          "weapons": [
+            "SnS",
+            "Bow"
+          ]
+        },
+        {
+          "name": "Atutteツ",
+          "class": "Oracle",
+          "role": "heal",
+          "weapons": [
+            "Orb",
+            "Wand"
+          ]
+        },
+        {
+          "name": "Xympha",
+          "class": "Oracle",
+          "role": "heal",
+          "weapons": [
+            "Orb",
+            "Wand"
+          ]
+        },
+        {
+          "name": "Deeツ",
+          "class": "Spellblade",
+          "role": "dps",
+          "weapons": [
+            "Staff",
+            "Dag"
+          ]
+        },
+        {
+          "name": "PewPewLeBlanc",
+          "class": "Spellblade",
+          "role": "dps",
+          "weapons": [
+            "Staff",
+            "Dag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P7",
+      "name": "Magic 2",
+      "type": "Magic",
+      "status": "proposed",
+      "capacity": 6,
+      "members": [
+        {
+          "name": "Glistening <3",
+          "class": "Ranger",
+          "role": "tank",
+          "weapons": [
+            "Bow",
+            "GS"
+          ]
+        },
+        {
+          "name": "ChaewonLSFM",
+          "class": "Warden",
+          "role": "tank",
+          "weapons": [
+            "SnS",
+            "Bow"
+          ]
+        },
+        {
+          "name": "IBloom s2",
+          "class": "Oracle",
+          "role": "heal",
+          "weapons": [
+            "Wand",
+            "Orb"
+          ]
+        },
+        {
+          "name": "teitto",
+          "class": "Oracle",
+          "role": "heal",
+          "weapons": [
+            "Orb",
+            "Wand"
+          ]
+        },
+        {
+          "name": "JohnJacob",
+          "class": "Spellblade",
+          "role": "dps",
+          "weapons": [
+            "Staff",
+            "Dag"
+          ]
+        },
+        {
+          "name": "Rhearos",
+          "class": "Enigma",
+          "role": "dps",
+          "weapons": [
+            "Orb",
+            "Staff"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P8",
+      "name": "KS 1",
+      "type": "Kill Squad",
+      "status": "proposed",
+      "capacity": 6,
+      "members": [
+        {
+          "name": "DizzyDreamz",
+          "class": "Paladin",
+          "role": "heal",
+          "weapons": [
+            "Wand",
+            "GS"
           ]
         },
         {
@@ -596,43 +413,7 @@
           ]
         },
         {
-          "name": "Xadiel",
-          "class": "Seeker",
-          "role": "heal",
-          "weapons": [
-            "Bow",
-            "Wand"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "P11",
-      "name": "Killsquad Omega",
-      "type": "Kill Squad · under-filled",
-      "status": "locked",
-      "capacity": 6,
-      "members": [
-        {
-          "name": "MidnightMunche",
-          "class": "Ravager",
-          "role": "dps",
-          "weapons": [
-            "GS",
-            "Dag"
-          ]
-        },
-        {
-          "name": "zoomtar",
-          "class": "Gladiator",
-          "role": "dps",
-          "weapons": [
-            "GS",
-            "Spear"
-          ]
-        },
-        {
-          "name": "Barbieツ",
+          "name": "Raveツ",
           "class": "Oracle",
           "role": "heal",
           "weapons": [
@@ -641,11 +422,47 @@
           ]
         },
         {
-          "name": "AerenLatgra",
-          "class": "Seeker",
+          "name": "三AvA三",
+          "class": "Ravager",
+          "role": "dps",
+          "weapons": [
+            "Dag",
+            "GS"
+          ]
+        },
+        {
+          "name": "NoShot",
+          "class": "Ravager",
+          "role": "dps",
+          "weapons": [
+            "Dag",
+            "GS"
+          ]
+        },
+        {
+          "name": "FaytCrus",
+          "class": "Ravager",
+          "role": "dps",
+          "weapons": [
+            "GS",
+            "Dag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P9",
+      "name": "KS 2",
+      "type": "Kill Squad",
+      "status": "proposed",
+      "capacity": 6,
+      "members": [
+        {
+          "name": "AyaMarshmellow",
+          "class": "Oracle",
           "role": "heal",
           "weapons": [
-            "Bow",
+            "Orb",
             "Wand"
           ]
         },
@@ -654,48 +471,45 @@
           "class": "Seeker",
           "role": "heal",
           "weapons": [
+            "Wand",
+            "Bow"
+          ]
+        },
+        {
+          "name": "Cecil25",
+          "class": "Seeker",
+          "role": "heal",
+          "weapons": [
             "Bow",
             "Wand"
           ]
         },
         {
-          "name": null,
-          "class": "Ravager or Scorpion — kill DPS",
+          "name": "Tozenji",
+          "class": "Scorpion",
           "role": "dps",
-          "weapons": []
-        }
-      ]
-    },
-    {
-      "id": "P12",
-      "name": "Fill Party",
-      "type": "Overflow · 4-man",
-      "status": "proposed",
-      "capacity": 4,
-      "members": [
-        {
-          "name": "Fingerbang",
-          "class": "Tank · class assumed",
-          "role": "tank",
-          "weapons": []
+          "weapons": [
+            "Xbow",
+            "Dag"
+          ]
         },
         {
-          "name": "Hattski",
-          "class": "Tank · class assumed",
-          "role": "tank",
-          "weapons": []
+          "name": "Tipsydevil",
+          "class": "Ravager",
+          "role": "dps",
+          "weapons": [
+            "Dag",
+            "GS"
+          ]
         },
         {
-          "name": "Cyberlous",
-          "class": "Tank · class assumed",
-          "role": "tank",
-          "weapons": []
-        },
-        {
-          "name": "SuperDevilJuice",
-          "class": "Oracle · assumed",
-          "role": "heal",
-          "weapons": []
+          "name": "Kill4foodstamps",
+          "class": "Ravager",
+          "role": "dps",
+          "weapons": [
+            "Dag",
+            "GS"
+          ]
         }
       ]
     }
