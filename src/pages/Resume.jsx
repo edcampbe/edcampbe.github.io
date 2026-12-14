@@ -1,16 +1,18 @@
 import data from "../data/resume.json";
 
-
 const statusColor = { "Completed": "var(--green)", "In Progress": "var(--blue)", "Planned": "var(--text-dim)" };
 
 export default function Resume() {
 
-
   return (
     <section>
       <p className="section-label">// resume</p>
-      <h2 className="section-title">Experience</h2><button className="btn print" onClick={() => window.print()}>Print / Save PDF</button>
-
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "1rem", marginBottom: "2.5rem" }}>
+        <h2 className="section-title" style={{ marginBottom: 0 }}>Experience</h2>
+        <a className="btn" href="https://www.linkedin.com/in/edcampbe/" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
+          LinkedIn <span aria-hidden="true">↗</span>
+        </a>
+      </div>
 
       <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginBottom: "3rem" }}>
         {data.experience.map(exp => (
