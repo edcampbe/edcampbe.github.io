@@ -11,7 +11,8 @@
       "OpenTofu"
     ],
     "status": "Local demo",
-    "github": "https://github.com/edcampbe/Portfolio-Kubernetes"
+    "github": "https://github.com/edcampbe/Portfolio-Kubernetes",
+    "architecture": "https://edcampbe.github.io/Portfolio-Kubernetes/"
   },
   {
     "id": 8,
