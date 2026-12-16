@@ -25,10 +25,11 @@ export default function Projects() {
             </div>
             <p style={{ fontSize: "0.82rem", color: "var(--text-dim)", lineHeight: 1.6 }}>{p.description}</p>
             <div style={{ marginTop: "auto" }}>{p.stack.map(t => <span className="tag" key={t}>{t}</span>)}</div>
-            {(p.github || p.swagger || p.demo || p.architecture) && (
-              <div style={{ display: "flex", flexDirection: p.architecture ? "column" : "row", alignItems: "flex-start", gap: "0.75rem 1.25rem", flexWrap: "wrap", fontSize: "0.8rem" }}>
+            {(p.github || p.swagger || p.demo || p.architecture || p.explorer) && (
+              <div style={{ display: "flex", flexDirection: (p.architecture || p.explorer) ? "column" : "row", alignItems: "flex-start", gap: "0.75rem 1.25rem", flexWrap: "wrap", fontSize: "0.8rem" }}>
                 {p.demo && <a className="green" href={p.demo} target="_blank" rel="noreferrer">Open party board ↗</a>}
                 {p.github && <a className="green" href={p.github} target="_blank" rel="noreferrer" aria-label={p.name + " repository"}>View repository ↗</a>}
+                {p.explorer && <a className="green" href={p.explorer} target="_blank" rel="noopener noreferrer">Open pipeline explorer ↗</a>}
                 {p.architecture && <a className="green" href={p.architecture} target="_blank" rel="noopener noreferrer">Explore Kubernetes architecture ↗</a>}
                 {p.swagger && <a className="green" href={p.swagger} target="_blank" rel="noreferrer">Open Swagger UI ↗</a>}
               </div>

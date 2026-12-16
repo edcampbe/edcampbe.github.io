@@ -38,7 +38,13 @@ export default function About({ setPage }) {
       </div>
 
       <div className="card">
-        <a className="green" href={projects[0].github}>Explore my Kubernetes architecture ↗</a><br/><br/>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: "1rem", marginBottom: "1.5rem" }}>
+          {projects.filter(p => p.architecture || p.explorer).map(p => (
+            <a key={p.id} className="green" href={p.architecture || p.explorer} target="_blank" rel="noopener noreferrer">
+              {p.architecture ? "Explore my Kubernetes architecture" : "Open pipeline explorer"} ↗
+            </a>
+          ))}
+        </div>
         <p className="section-label" style={{ marginBottom: "1rem" }}>// selected_projects</p>
         {projects.map(p => (
           <div key={p.name} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem", marginBottom: "0.75rem" }}>

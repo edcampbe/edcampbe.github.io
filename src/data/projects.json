@@ -15,6 +15,20 @@
     "architecture": "https://edcampbe.github.io/Portfolio-Kubernetes/"
   },
   {
+    "id": 9,
+    "name": "GitHub Pipelines",
+    "description": "I built reusable GitHub Actions for testing, security scans and signed container releases. Follow a sample repository through the pipeline to see each check, a failure example and the YAML behind it.",
+    "stack": [
+      "GitHub Actions",
+      "Docker",
+      "Trivy",
+      "Cosign"
+    ],
+    "status": "Live",
+    "github": "https://github.com/edcampbe/github-pipelines",
+    "explorer": "https://edcampbe.github.io/github-pipelines/"
+  },
+  {
     "id": 8,
     "name": "TL War Board",
     "description": "A Throne and Liberty guild planner. Search party assignments, highlight roles, and spot open slots or missing Seekers across the roster.",
