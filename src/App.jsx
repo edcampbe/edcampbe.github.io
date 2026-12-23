@@ -38,6 +38,7 @@ export default function App({ page }) {
 
   useEffect(() => {
     const target = document.getElementById(location.hash.slice(1));
+    if (target instanceof HTMLDetailsElement) target.open = true;
     target?.scrollIntoView({ behavior: "instant" });
     function restoreAccent(event) {
       if (event.persisted) setBlue(readAccent());

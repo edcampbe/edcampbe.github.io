@@ -294,7 +294,8 @@ nav a[aria-current="page"]:after {
   position: absolute;
   bottom: 6.3%;
   left: 0;
-  gap: clamp(28px, 4.5vw, 84px);
+  align-items: flex-end;
+  gap: clamp(24px, 3.7vw, 68px);
 }
 .facts a {
   display: grid;
@@ -306,6 +307,12 @@ nav a[aria-current="page"]:after {
   font: 400 clamp(26px, 2.2vw, 36px) var(--tech);
   letter-spacing: 0.01em;
   color: white;
+}
+.facts a:hover {
+  color: var(--ice);
+}
+.revenue-short {
+  display: none;
 }
 .facts a:hover b,
 footer a:hover,
@@ -540,6 +547,12 @@ footer a:last-child {
   .facts {
     bottom: 7%;
   }
+  .revenue-label {
+    display: none;
+  }
+  .revenue-short {
+    display: inline;
+  }
   .portrait img {
     mask-image:
       linear-gradient(90deg, transparent, #000 35%),
@@ -741,6 +754,32 @@ footer a:last-child {
   width: 66px;
   height: 66px;
   margin: 0 auto 8px;
+}
+.badges.compact {
+  gap: 5px;
+}
+.badges.compact svg {
+  width: clamp(32px, 2.65vw, 42px);
+  height: auto;
+  margin: 0;
+}
+.facts a:hover .badges,
+.facts a:focus-visible .badges {
+  filter: drop-shadow(0 0 6px #77baff66);
+}
+@media (max-width: 480px) {
+  .badges.compact {
+    gap: 2px;
+  }
+  .badges.compact svg {
+    width: clamp(24px, 7vw, 32px);
+  }
+}
+@media (max-width: 360px) {
+  .facts {
+    flex-wrap: wrap;
+    row-gap: 22px;
+  }
 }
 .ratings {
   display: grid;
