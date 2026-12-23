@@ -1,67 +1,82 @@
 import { useState } from "react";
 import skills from "../data/skills.json";
+import data from "../data/resume.json";
+import CertificationBadges from "../components/CertificationBadges";
+
+const rated = skills
+  .filter((s) => Number.isFinite(s.level))
+  .sort((a, b) => b.level - a.level || a.name.localeCompare(b.name));
+
+function groupBy(items, category) {
+  const groups = new Map();
+  for (const s of items) {
+    const key = category(s);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(s);
+  }
+  return [...groups];
+}
+const byCategory = groupBy(rated, (s) => s.ratingCategory ?? s.category);
+const practices = groupBy(
+  skills.filter(
+    (s) => !Number.isFinite(s.level) || s.ratingCategory || s.toolCategory,
+  ),
+  (s) => s.toolCategory ?? s.category,
+);
 
 export default function Skills() {
-
   const [grouped, setGrouped] = useState(false);
-  const rated = skills.filter(skill => Number.isFinite(skill.level))
-    .sort((a, b) => b.level - a.level || a.name.localeCompare(b.name));
-  const sections = new Map();
-  const groups = new Map();
-  for (const skill of rated) {
-    const category = grouped ? skill.ratingCategory ?? skill.category : "All skills";
-    if (!sections.has(category)) sections.set(category, []);
-    sections.get(category).push(skill);
-  }
-  for (const skill of skills) {
-    const category = skill.toolCategory ?? skill.category;
-    if (Number.isFinite(skill.level) && !skill.ratingCategory && !skill.toolCategory) continue;
-    if (!groups.has(category)) groups.set(category, []);
-    groups.get(category).push(skill);
-  }
-
   return (
-    <section>
-      <p className="section-label">// skills</p>
-      <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "1rem", marginBottom: "2rem" }}>
-        <h2 className="section-title" style={{ margin: 0 }}>Skills</h2>
-        <div role="group" aria-label="Skills view">
-          {["Highest first", "By category"].map((label, index) => (
-            <button key={label} type="button" aria-pressed={grouped === Boolean(index)}
-              className={grouped === Boolean(index) ? "nav-btn active" : "nav-btn"}
-              onClick={() => setGrouped(Boolean(index))}>{label}</button>
-          ))}
+    <section id="skills" className="wrap chapter">
+      <div className="kicker">03 / Toolkit</div>
+      <div className="line">
+        <h2>Skills</h2>
+        <div className="filters" role="group" aria-label="Skill order">
+          <button aria-pressed={!grouped} onClick={() => setGrouped(false)}>
+            Highest first
+          </button>
+          <button aria-pressed={grouped} onClick={() => setGrouped(true)}>
+            By category
+          </button>
         </div>
       </div>
-
-      <div style={{ display: "flex", flexDirection: "column", gap: "2.5rem" }}>
-        {[...sections].map(([cat, items]) => (
-          <div key={cat}>
-            {grouped && <p style={{ fontSize: "0.72rem", color: "var(--green)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: "1rem" }}>{cat}</p>}
-            <div className="grid-2">
-              {items.map(s => (
-                <div key={s.id}>
-                  <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "0.35rem" }}>
-                    <span style={{ fontSize: "0.82rem" }}>{s.name}</span>
-                    <span style={{ fontSize: "0.75rem", color: "var(--text-dim)" }}>{s.level}%</span>
-                  </div>
-                  <div className="skill-bar-track">
-                    <div className="skill-bar-fill" style={{ width: `${s.level}%` }} />
-                  </div>
-                </div>
-              ))}
-            </div>
+      {(grouped ? byCategory : [["All skills", rated]]).map(([name, items]) => (
+        <div key={name}>
+          {grouped && <h3>{name}</h3>}
+          <div className="ratings">
+            {items.map((s) => (
+              <div key={s.id}>
+                <span>{s.name}</span>
+                <small>{s.level}%</small>
+                <progress value={s.level} max="100" aria-label={s.name} />
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+      <h3>Tools &amp; practices</h3>
+      <div id="groups">
+        {practices.map(([name, items]) => (
+          <div key={name} className="group">
+            <b>{name}</b>
+            <p>{items.map((s) => s.name).join(", ")}</p>
           </div>
         ))}
       </div>
-      <h3 className="section-title" style={{ margin: "3rem 0 1.5rem", fontSize: "1.65rem" }}>Tools &amp; practices</h3>
-      <div className="grid-2">
-        {[...groups].map(([category, items]) => (
-          <article className="card" key={category}>
-            <h4 style={{ marginBottom: "0.85rem" }}>{category}</h4>
-            {items.map(item => <span className="tag" key={item.id}>{item.name}</span>)}
-          </article>
-        ))}
+      <div id="certifications">
+        <h3>Certifications</h3>
+        <CertificationBadges />
+        <div id="certs">
+          {data.certifications.map((c) => (
+            <div key={c.id}>
+              <b>{c.name}</b>
+              <small>
+                {c.status}
+                {c.issued && " · " + c.issued}
+              </small>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

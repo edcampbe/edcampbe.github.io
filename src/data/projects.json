@@ -12,7 +12,8 @@
     ],
     "status": "Local demo",
     "github": "https://github.com/edcampbe/Portfolio-Kubernetes",
-    "architecture": "https://edcampbe.github.io/Portfolio-Kubernetes/"
+    "architecture": "https://edcampbe.github.io/Portfolio-Kubernetes/",
+    "feature": "Cluster explorer"
   },
   {
     "id": 9,
@@ -26,7 +27,8 @@
     ],
     "status": "Live",
     "github": "https://github.com/edcampbe/github-pipelines",
-    "explorer": "https://edcampbe.github.io/github-pipelines/"
+    "explorer": "https://edcampbe.github.io/github-pipelines/",
+    "feature": "Pipeline explorer"
   },
   {
     "id": 8,
@@ -39,7 +41,8 @@
       "JSON"
     ],
     "status": "Live",
-    "demo": "/TL-War-Board/"
+    "demo": "/TL-War-Board/",
+    "feature": "Party board"
   },
   {
     "id": 5,
@@ -102,7 +105,8 @@
     ],
     "status": "In Progress",
     "github": "https://github.com/edcampbe/mmo-damage-api",
-    "swagger": "https://edcampbe.github.io/mmo-damage-api/swagger/"
+    "swagger": "https://edcampbe.github.io/mmo-damage-api/swagger/",
+    "feature": "Damage API"
   },
   {
     "id": 7,
