@@ -18,7 +18,11 @@ export default function Resume() {
       <p className="summary">{data.summary}</p>
       <div id="jobs">
         {data.experience.map((job, i) => (
-          <details key={job.id} open={i === 0}>
+          <details
+            key={job.id}
+            id={job.company.toLowerCase().replaceAll(" ", "-")}
+            open={i === 0}
+          >
             <summary>
               <small>{job.period}</small>
               <strong>{job.company}</strong>

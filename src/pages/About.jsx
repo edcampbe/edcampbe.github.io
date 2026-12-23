@@ -2,9 +2,9 @@ import { useState } from "react";
 import projects from "../data/projects.json";
 import data from "../data/resume.json";
 import { Icon, Wordmark, DemoArt } from "../components/Graphics";
+import CertificationBadges from "../components/CertificationBadges";
 
 const demos = projects.filter((p) => p.feature);
-const count = (n) => String(n).padStart(2, "0");
 
 function Featured() {
   const [index, setIndex] = useState(0);
@@ -67,8 +67,9 @@ export default function About() {
             <div className="lead">
               <h2>{data.experience[0].role}</h2>
               <p>
-                I build APIs and data platforms with C#, .NET and Azure. My side
-                projects explore Kubernetes, automation and how games work.
+                I build cloud platforms with C#, .NET and Azure. At ASG, I led a
+                team of five and shipped TIDE, which tracked 2–3 million fiber
+                installation sites for Verizon.
               </p>
               <div className="buttons">
                 <a href="/projects/" className="primary">
@@ -88,16 +89,18 @@ export default function About() {
             <a href="/experience/">
               <b>8+</b>Years of experience
             </a>
-            <a href="/projects/">
-              <b>{count(projects.length)}</b>Projects
+            <a
+              href="/experience/#asg"
+              aria-label="TIDE generated about $2 million in annual recurring revenue. Read about my work at ASG."
+            >
+              <b>~$2M</b>
+              <span className="revenue-label">TIDE annual recurring revenue</span>
+              <span className="revenue-short" title="Annual recurring revenue">
+                TIDE ARR
+              </span>
             </a>
             <a href="/skills/#certifications">
-              <b>
-                {count(
-                  data.certifications.filter((c) => c.status === "Completed")
-                    .length,
-                )}
-              </b>
+              <CertificationBadges compact />
               Certifications
             </a>
           </div>

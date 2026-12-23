@@ -42,49 +42,46 @@ const badges = [
   },
 ];
 
-export default function CertificationBadges() {
+export default function CertificationBadges({ compact = false }) {
   return (
-    <div className="card badge-case">
-      <div className="badges">
-        {badges.map(({ label, title, rim, shade, shape, symbol }, i) => (
-          <figure key={label} title={title}>
-            <svg viewBox="0 0 64 64" role="img" aria-label={title}>
-              <defs>
-                <linearGradient id={`gem${i}`} x2="0.35" y2="1">
-                  <stop stopColor="#fff" />
-                  <stop offset=".32" stopColor={rim} />
-                  <stop offset=".68" stopColor={shade} />
-                  <stop offset="1" stopColor={rim} />
-                </linearGradient>
-              </defs>
-              <path
-                d={shape}
-                fill={`url(#gem${i})`}
-                stroke={rim}
-                strokeLinejoin="round"
-              />
-              <path
-                d={shape}
-                transform="translate(5.76 5.76) scale(.82)"
-                fill="#101b32"
-                stroke="#17243d"
-              />
-              <path
-                d={shape}
-                transform="translate(8 8) scale(.75)"
-                fill={shade}
-                fillOpacity=".64"
-                stroke={rim}
-                strokeWidth="2"
-              />
-              {symbol}
-              <path d="M14 21 32 11 46 18 19 31Z" fill="white" opacity=".15" />
-            </svg>
-            <figcaption>{label}</figcaption>
-          </figure>
-        ))}
-      </div>
-      <p className="section-label">Certifications</p>
+    <div className={compact ? "badges compact" : "badges"}>
+      {badges.map(({ label, title, rim, shade, shape, symbol }, i) => (
+        <figure key={label} title={title}>
+          <svg viewBox="0 0 64 64" role="img" aria-label={title}>
+            <defs>
+              <linearGradient id={`gem${i}`} x2="0.35" y2="1">
+                <stop stopColor="#fff" />
+                <stop offset=".32" stopColor={rim} />
+                <stop offset=".68" stopColor={shade} />
+                <stop offset="1" stopColor={rim} />
+              </linearGradient>
+            </defs>
+            <path
+              d={shape}
+              fill={`url(#gem${i})`}
+              stroke={rim}
+              strokeLinejoin="round"
+            />
+            <path
+              d={shape}
+              transform="translate(5.76 5.76) scale(.82)"
+              fill="#101b32"
+              stroke="#17243d"
+            />
+            <path
+              d={shape}
+              transform="translate(8 8) scale(.75)"
+              fill={shade}
+              fillOpacity=".64"
+              stroke={rim}
+              strokeWidth="2"
+            />
+            {symbol}
+            <path d="M14 21 32 11 46 18 19 31Z" fill="white" opacity=".15" />
+          </svg>
+          {!compact && <figcaption>{label}</figcaption>}
+        </figure>
+      ))}
     </div>
   );
 }
