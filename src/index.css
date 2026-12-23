@@ -736,6 +736,36 @@ footer a:last-child {
 .career-project summary {
   grid-template-columns: 47% 1fr auto;
 }
+.career-project .description {
+  max-width: 1160px;
+}
+.career-project p {
+  max-width: 76ch;
+  color: var(--ice);
+}
+.career-project dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 32ch), 1fr));
+  gap: 18px clamp(28px, 4vw, 60px);
+  margin: 22px 0 6px;
+}
+.career-project dt {
+  color: var(--ice);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.career-project dt::before {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 18px;
+  height: 1px;
+  margin-right: 10px;
+  background: var(--hot);
+}
+.career-project dd {
+  margin: 0;
+}
 .links:empty {
   display: none;
 }

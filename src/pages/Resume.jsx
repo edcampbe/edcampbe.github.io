@@ -49,7 +49,19 @@ export default function Resume() {
             <strong>{p.name}</strong>
             <span>{p.period}</span>
           </summary>
-          <div className="description">{p.description}</div>
+          <div className="description">
+            <p>{p.description}</p>
+            {p.details?.length > 0 && (
+              <dl>
+                {p.details.map(({ label, text }) => (
+                  <div key={label}>
+                    <dt>{label}</dt>
+                    <dd>{text}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
+          </div>
         </details>
       ))}
       <h2>Education</h2>
