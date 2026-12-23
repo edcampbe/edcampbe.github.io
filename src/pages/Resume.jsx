@@ -6,7 +6,7 @@ export default function Resume() {
     <section id="experience" className="wrap chapter">
       <div className="kicker">02 / Career</div>
       <div className="line">
-        <h2>Experience</h2>
+        <h1>Experience</h1>
         <a
           href="https://www.linkedin.com/in/edcampbe/"
           target="_blank"
@@ -38,7 +38,7 @@ export default function Resume() {
           </details>
         ))}
       </div>
-      <h3>Selected projects</h3>
+      <h2>Selected projects</h2>
       {data.projects.map((p) => (
         <details className="career-project" key={p.name}>
           <summary>
@@ -48,7 +48,7 @@ export default function Resume() {
           <div className="description">{p.description}</div>
         </details>
       ))}
-      <h3>Education</h3>
+      <h2>Education</h2>
       {data.education.map((e) => (
         <p className="summary" key={e.id}>
           {e.degree} · {e.institution} · {e.year}

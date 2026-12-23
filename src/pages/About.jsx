@@ -71,7 +71,7 @@ export default function About() {
                 projects explore Kubernetes, automation and how games work.
               </p>
               <div className="buttons">
-                <a href="#projects" className="primary">
+                <a href="/projects/" className="primary">
                   View projects <Icon />
                 </a>
                 <a
@@ -85,13 +85,13 @@ export default function About() {
             </div>
           </div>
           <div className="facts">
-            <a href="#experience">
+            <a href="/experience/">
               <b>8+</b>Years of experience
             </a>
-            <a href="#projects">
+            <a href="/projects/">
               <b>{count(projects.length)}</b>Projects
             </a>
-            <a href="#certifications">
+            <a href="/skills/#certifications">
               <b>
                 {count(
                   data.certifications.filter((c) => c.status === "Completed")

@@ -7,7 +7,7 @@ export function Icon({ name = "arrow", up = false }) {
 }
 export function Logo() {
   return (
-    <a href="#about" className="logo" aria-label="Edward Campbell, home">
+    <a href="/" className="logo" aria-label="Edward Campbell, home">
       <Icon name="ec" />
     </a>
   );

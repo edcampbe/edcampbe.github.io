@@ -21,7 +21,7 @@ export default function Projects() {
       <div className="kicker">01 / Work</div>
       <div className="line">
         <div className="project-heading">
-          <h2>Projects</h2>
+          <h1>Projects</h1>
           <a
             className="linkedin"
             href="https://github.com/edcampbe"

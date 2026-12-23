@@ -59,11 +59,23 @@ p {
   width: min(86%, 1440px);
   margin-inline: auto;
 }
+[data-page]:not([data-page="about"]) #top {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(ellipse 72% 460px at 24% 0, #0b1b32, transparent);
+}
+main {
+  flex: 1;
+}
 header {
+  position: relative;
+  z-index: 5;
+}
+[data-page="about"] header {
   position: absolute;
   top: 0;
   width: 100%;
-  z-index: 5;
 }
 .heading,
 nav,
@@ -107,10 +119,10 @@ nav a {
   position: relative;
 }
 nav a:hover,
-nav a:first-child {
+nav a[aria-current="page"] {
   color: white;
 }
-nav a:first-child:after {
+nav a[aria-current="page"]:after {
   content: "";
   height: 1px;
   background: var(--ice);
@@ -229,7 +241,7 @@ nav a:first-child:after {
   width: 35px;
   height: 1px;
 }
-h1 {
+.hero h1 {
   width: 89%;
   margin: clamp(18px, 1.7vw, 29px) 0 clamp(26px, 2.5vw, 42px);
   mask-image: linear-gradient(90deg, #000 0 80%, #000e 91%, #0006 100%);
@@ -238,7 +250,7 @@ h1 {
   margin-block-start: calc(clamp(18px, 1.7vw, 29px) - 30px);
   margin-block-end: calc(clamp(26px, 2.5vw, 42px) - 30px);
 }
-h1 svg {
+.hero h1 svg {
   width: 100%;
   height: auto;
   display: block;
@@ -357,12 +369,23 @@ aside {
   background: #4f87d91a;
 }
 .chapter {
-  padding-block: 90px 40px;
+  padding-block: clamp(45px, 5vw, 82px) 52px;
 }
 .kicker {
   margin-bottom: 12px;
 }
-.chapter h2 {
+.kicker::before {
+  content: "";
+  display: inline-block;
+  width: 35px;
+  height: 1px;
+  margin-right: 13px;
+  vertical-align: middle;
+  background: var(--hot);
+}
+.chapter h1 {
+  color: var(--ice);
+  text-shadow: 0 0 28px #3a90fd44;
   font: 400 clamp(40px, 4.8vw, 78px)/1 var(--tech);
   letter-spacing: -0.04em;
 }
@@ -413,7 +436,7 @@ summary:hover strong {
   color: #a6d4ff;
 }
 summary strong,
-.chapter h3 {
+.chapter h2 {
   font: 400 clamp(20px, 2vw, 30px) var(--tech);
 }
 summary span,
@@ -484,6 +507,9 @@ footer {
 }
 footer a:last-child {
   margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 @media (max-width: 1050px) {
   nav {
@@ -544,7 +570,10 @@ footer a:last-child {
   nav.open {
     display: grid;
   }
-  nav a:first-child:after {
+  nav a[aria-current="page"] {
+    color: var(--hot);
+  }
+  nav a[aria-current="page"]:after {
     display: none;
   }
   .heading {
@@ -589,7 +618,7 @@ footer a:last-child {
   .eyebrow i {
     width: 17px;
   }
-  h1 {
+  .hero h1 {
     width: 100%;
     mask-image: none;
     margin: -12px 0 -5px -15px;
@@ -635,9 +664,6 @@ footer a:last-child {
   }
   #featured > svg:first-child {
     width: 56px;
-  }
-  .chapter {
-    padding-top: 58px;
   }
   .line {
     margin-bottom: 22px;
@@ -691,7 +717,7 @@ footer a:last-child {
   margin: 12px 0 34px;
   color: var(--grey);
 }
-.chapter h3 {
+.chapter h2 {
   margin: 50px 0 18px;
 }
 .career-project summary {

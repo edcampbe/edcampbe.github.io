@@ -30,7 +30,7 @@ export default function Skills() {
     <section id="skills" className="wrap chapter">
       <div className="kicker">03 / Toolkit</div>
       <div className="line">
-        <h2>Skills</h2>
+        <h1>Skills</h1>
         <div className="filters" role="group" aria-label="Skill order">
           <button aria-pressed={!grouped} onClick={() => setGrouped(false)}>
             Highest first
@@ -42,7 +42,7 @@ export default function Skills() {
       </div>
       {(grouped ? byCategory : [["All skills", rated]]).map(([name, items]) => (
         <div key={name}>
-          {grouped && <h3>{name}</h3>}
+          {grouped && <h2>{name}</h2>}
           <div className="ratings">
             {items.map((s) => (
               <div key={s.id}>
@@ -54,7 +54,7 @@ export default function Skills() {
           </div>
         </div>
       ))}
-      <h3>Tools &amp; practices</h3>
+      <h2>Tools &amp; practices</h2>
       <div id="groups">
         {practices.map(([name, items]) => (
           <div key={name} className="group">
@@ -64,7 +64,7 @@ export default function Skills() {
         ))}
       </div>
       <div id="certifications">
-        <h3>Certifications</h3>
+        <h2>Certifications</h2>
         <CertificationBadges />
         <div id="certs">
           {data.certifications.map((c) => (
