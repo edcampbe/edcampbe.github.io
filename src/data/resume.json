@@ -120,27 +120,77 @@
     {
       "name": "HaulerBox",
       "period": "Go · Hauler · Skopeo",
-      "description": "I built a Go web interface that packages Hauler and Skopeo in a container. Users can move images between registries and create portable Hauler bundles without running CLI commands."
+      "description": "I built HaulerBox to give teams two ways to move container images without writing shell commands. I packaged Hauler and Skopeo in one container and built the web interface in Go.",
+      "details": [
+        {
+          "label": "Registry transfers",
+          "text": "When both registries are reachable, users choose a source image and a destination. HaulerBox uses Skopeo to copy the image between them."
+        },
+        {
+          "label": "Offline delivery",
+          "text": "When a direct transfer isn’t possible, users can create a portable Hauler bundle and carry the images into a disconnected environment."
+        }
+      ]
     },
     {
       "name": "TIDE",
       "period": "ASG · Fiber installation management",
-      "description": "I designed and shipped a platform for Verizon that tracked 2–3 million fiber installation locations. It supported 300 internal users and processed 20,000–30,000 transactions a day."
+      "description": "I designed and shipped TIDE at ASG to help Verizon manage fiber installations. ASG turned the platform into a subscription product that generated roughly $2 million in annual recurring revenue.",
+      "details": [
+        {
+          "label": "Data architecture",
+          "text": "I designed the data layer to track 2–3 million installation sites across terabytes of storage. The platform supported 300 internal users and processed 20,000–30,000 transactions a day."
+        },
+        {
+          "label": "Access control",
+          "text": "I designed the platform’s authentication and authorization system using OAuth 2.0 and JSON Web Tokens. Role-based permissions determined which actions each user could take."
+        }
+      ]
     },
     {
       "name": "ESS",
       "period": "ASG · Workforce management",
-      "description": "I designed and delivered an internal platform that brought skills, rosters, and contractor records together for 600 employees and contractors."
+      "description": "I designed and delivered ESS, an internal platform that ASG used to manage a workforce of 600 employees and contractors.",
+      "details": [
+        {
+          "label": "Skills and staffing",
+          "text": "I linked skills to roster entries so team leads could see which people had the expertise an assignment required."
+        },
+        {
+          "label": "Contractor records",
+          "text": "I designed ESS to keep contractor-specific information alongside the roster. Teams could review skills across the entire workforce while maintaining separate details for contractors."
+        }
+      ]
     },
     {
       "name": "Microsoft Dynamics GP integration",
       "period": "Dec 2020 — Feb 2021",
-      "description": "I built web services that connected Microsoft Dynamics GP to internal systems and used XML serialization to exchange data with SQL Server."
+      "description": "I connected Microsoft Dynamics GP, an enterprise resource planning system, to internal applications that used SQL Server.",
+      "details": [
+        {
+          "label": "Web services",
+          "text": "I built web services that gave internal applications a common way to exchange business records with Dynamics GP."
+        },
+        {
+          "label": "Data exchange",
+          "text": "I used XML serialization to convert application objects into a format the services could exchange with SQL Server."
+        }
+      ]
     },
     {
       "name": "Stock market simulator",
       "period": "Sep 2015 — May 2016",
-      "description": "I built a stock market simulation app in Android Studio and wrote the backend logic to process market data."
+      "description": "I built an Android app that let users follow a simulated stock market without putting real money at risk.",
+      "details": [
+        {
+          "label": "Android interface",
+          "text": "I used Android Studio to build the mobile interface, where users could see how stock prices changed as the simulation ran."
+        },
+        {
+          "label": "Market data",
+          "text": "I wrote the backend logic that processed market data and supplied the values behind the price changes shown in the app."
+        }
+      ]
     }
   ]
 }
