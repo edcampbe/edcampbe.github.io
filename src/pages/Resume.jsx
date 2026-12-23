@@ -26,13 +26,19 @@ export default function Resume() {
             <summary>
               <small>{job.period}</small>
               <strong>{job.company}</strong>
-              <span>
-                {job.role}
-                {i === 0 && " / SWE 3"}
-              </span>
+              <span>{job.assignment ?? job.role}</span>
             </summary>
             <div className="description">
-              <p>{job.location}</p>
+              <p>
+                {job.assignment && (
+                  <>
+                    {job.role}
+                    {job.level && ` / ${job.level}`} ·{" "}
+                  </>
+                )}
+                {job.location}
+                {job.environment && ` · ${job.environment}`}
+              </p>
               <ul>
                 {job.bullets.map((b) => (
                   <li key={b}>{b}</li>
