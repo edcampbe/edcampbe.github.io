@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Icon, Logo } from "./Graphics";
 
-export default function Nav({ blue, setBlue }) {
+export default function Nav({ pages, page, blue, setBlue }) {
   const [open, setOpen] = useState(false);
   return (
     <header
@@ -14,12 +14,13 @@ export default function Nav({ blue, setBlue }) {
     >
       <div className="wrap heading">
         <Logo />
-        <nav aria-label="Sections" id="nav" className={open ? "open" : ""}>
-          {["About", "Projects", "Experience", "Skills"].map((name) => (
+        <nav aria-label="Main" id="nav" className={open ? "open" : ""}>
+          {pages.map(({ id, name, href }) => (
             <a
-              key={name}
+              key={id}
+              aria-current={page === id ? "page" : undefined}
               onClick={() => setOpen(false)}
-              href={"#" + name.toLowerCase()}
+              href={href}
             >
               {name}
             </a>
