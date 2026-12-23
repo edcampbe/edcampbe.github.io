@@ -4,13 +4,18 @@
       "id": 1,
       "company": "Booz Allen Hamilton",
       "role": "Senior Software Engineer",
+      "level": "SWE 3",
+      "assignment": "DevOps / Platform Engineer",
+      "environment": "AWS GovCloud · Air-gapped DoD environment",
       "period": "Dec 2025 — Present",
       "location": "Hybrid",
       "bullets": [
-        "Lead engineer on 3DX platform deployment, standing up the application on Linux as the foundation for Rancher-based containerization",
-        "Refactored the 3DX install codebase to clean architecture and Google style conventions; added comprehensive markdown documentation, reducing onboarding ramp-up for incoming engineers",
-        "Authored a technical proposal adopted by the project team to improve install reliability",
-        "Supporting buildout of the project's airgap environment using Terraform, Kubernetes, AWS, and Rancher"
+        "Led deployment of RKE2 Kubernetes on Red Hat Enterprise Linux (RHEL) hardened to STIG and CIS benchmarks. Authored about 70% of the installation automation commits, covering offline image bundles, kernel settings and SELinux enforcement.",
+        "Wrote all Terragrunt and OpenTofu code for a six-node cluster with self-healing bootstrap via AWS Systems Manager (SSM). Migrated 25 live security group resources into code without downtime. Redesigned scripts to remove scheduler waits that accounted for 48 minutes of a 90-minute node rebuild.",
+        "Used Flux GitOps to deploy 26 Platform One Big Bang packages, including Istio and Kyverno, in seven groups ordered by dependency. Connected Keycloak to Active Directory over LDAPS, enabled OIDC single sign-on and synced secrets from Vault.",
+        "Built the air-gapped software supply chain. Replaced Nexus with Amazon ECR, mirrored Iron Bank images, generated Hauler bundles and synced GitHub repositories to AWS CodeCommit. Delivered the transfer package on schedule.",
+        "Established organization-wide DevSecOps checks by combining reusable Gitleaks, Checkov and OpenTofu workflows into one required CI check. Added CODEOWNERS review rules and a reproducible Podman development container.",
+        "Worked with network engineers to configure F5 ingress and route traffic through an internal load balancer and Traefik to the Istio gateway using a wildcard TLS certificate."
       ]
     },
     {
