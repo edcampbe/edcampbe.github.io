@@ -120,7 +120,7 @@
       "status": "Planned"
     }
   ],
-  "summary": "I’m a senior software engineer with 8+ years of experience building backend systems. I work primarily with C#, .NET Core, SQL Server, and Azure, from designing REST APIs and databases to deploying cloud applications.",
+  "summary": "I’m a senior software engineer with 8+ years of experience building .NET services and cloud platforms. At ASG, I used Azure DevOps to cut build and deployment time from two hours to under ten minutes. At Booz Allen Hamilton, I automate Kubernetes deployments in an air-gapped AWS GovCloud environment.",
   "projects": [
     {
       "name": "HaulerBox",
