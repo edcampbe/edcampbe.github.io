@@ -44,10 +44,9 @@
       "JavaScript"
     ],
     "status": "Browser demo",
-    "simulator": "https://edcampbe.github.io/mmo-damage-ui/",
-    "swagger": "https://edcampbe.github.io/mmo-damage-api/swagger/",
-    "api": "https://github.com/edcampbe/mmo-damage-api",
-    "ui": "https://github.com/edcampbe/mmo-damage-ui",
-    "feature": "Try a matchup"
+    "simulator": "https://edcampbe.github.io/mmo-damage-simulator/",
+    "swagger": "https://edcampbe.github.io/mmo-damage-simulator/swagger/",
+    "feature": "Try a matchup",
+    "github": "https://github.com/edcampbe/mmo-damage-simulator"
   }
 ]

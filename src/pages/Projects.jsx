@@ -8,8 +8,6 @@ const destinations = {
   architecture: "Explore architecture",
   explorer: "Open pipeline explorer",
   simulator: "Open simulator",
-  api: "API source",
-  ui: "UI source",
   swagger: "Open Swagger UI",
   github: "View repository",
 };
