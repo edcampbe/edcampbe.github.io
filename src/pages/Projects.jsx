@@ -10,7 +10,6 @@ const destinations = {
   simulator: "Open simulator",
   api: "API source",
   ui: "UI source",
-  demo: "Open party board",
   swagger: "Open Swagger UI",
   github: "View repository",
 };

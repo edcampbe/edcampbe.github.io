@@ -49,19 +49,5 @@
     "api": "https://github.com/edcampbe/mmo-damage-api",
     "ui": "https://github.com/edcampbe/mmo-damage-ui",
     "feature": "Try a matchup"
-  },
-  {
-    "id": 8,
-    "name": "TL War Board",
-    "category": "Experiments",
-    "description": "I built a roster viewer for Throne and Liberty guilds. Find a player, check party assignments and spot groups that need a healer.",
-    "stack": [
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "JSON"
-    ],
-    "status": "Live",
-    "demo": "/TL-War-Board/"
   }
 ]
