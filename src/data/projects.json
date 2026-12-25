@@ -14,6 +14,7 @@
   {
     "id": 11,
     "name": "Atlas",
+    "preview": "/atlas/",
     "category": "Backend",
     "description": "I’m designing a .NET service that tracks changes to infrastructure over time. The first test will replay synthetic inventory updates locally to see whether duplicate or late events can overwrite newer records.",
     "stack": [
