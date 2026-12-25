@@ -6,6 +6,6 @@ Run `npm ci` with Node 22.12+ and start development with `npm run dev`. Run `npm
 
 Vite builds a separate HTML entry for each page. The homepage at `/` features the portrait and demos. Projects, Experience and Skills have permanent URLs at `/projects/`, `/experience/` and `/skills/`. The certifications link goes to `/skills/#certifications`. Old homepage bookmarks such as `/#projects` still work.
 
-Edit projects, experience and skills in [src/data](src/data). Projects with a `feature` label appear in the homepage carousel. The introduction and career highlights live in [About.jsx](src/pages/About.jsx). Everything bundled here is public.
+Edit projects, experience and skills in [src/data](src/data). Projects with a `feature` label appear in the homepage carousel in list order. The Projects page builds its filters from each entry’s `category`. The introduction and career highlights live in [About.jsx](src/pages/About.jsx). Everything bundled here is public.
 
 Under Settings → Pages choose GitHub Actions. Each push to main builds and deploys dist. The workflow can also be run manually from Actions.

@@ -33,7 +33,7 @@ function Featured() {
       <a
         id="featured"
         aria-live="polite"
-        href={p.architecture || p.explorer || p.demo || p.swagger}
+        href={p.architecture || p.explorer || p.simulator}
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -67,9 +67,10 @@ export default function About() {
             <div className="lead">
               <h2>{data.experience[0].role}</h2>
               <p>
-                I build cloud platforms with C#, .NET and Azure. At ASG, I led a
-                team of five and shipped TIDE, which tracked 2–3 million fiber
-                installation sites for Verizon.
+                I build distributed systems, cloud infrastructure, and developer
+                tools. My work spans enterprise .NET applications, Kubernetes
+                platforms, secure deployment automation, and AI-assisted software
+                engineering.
               </p>
               <div className="buttons">
                 <a href="/projects/" className="primary">

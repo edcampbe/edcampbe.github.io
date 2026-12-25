@@ -2,9 +2,14 @@ import { useState } from "react";
 import projects from "../data/projects.json";
 import { Icon } from "../components/Graphics";
 
+const categories = ["All", ...new Set(projects.map((p) => p.category))];
+
 const destinations = {
   architecture: "Explore architecture",
   explorer: "Open pipeline explorer",
+  simulator: "Open simulator",
+  api: "API source",
+  ui: "UI source",
   demo: "Open party board",
   swagger: "Open Swagger UI",
   github: "View repository",
@@ -12,9 +17,7 @@ const destinations = {
 export default function Projects() {
   const [filter, setFilter] = useState("All");
   const visible = projects.filter(
-    (p) =>
-      filter === "All" ||
-      (filter === "Live demos" ? p.feature : p.status === "In Progress"),
+    (p) => filter === "All" || p.category === filter,
   );
   return (
     <section id="projects" className="wrap chapter">
@@ -33,7 +36,7 @@ export default function Projects() {
           </a>
         </div>
         <div className="filters" role="group" aria-label="Filter projects">
-          {["All", "Live demos", "In progress"].map((f) => (
+          {categories.map((f) => (
             <button
               key={f}
               aria-pressed={f === filter}
@@ -53,7 +56,7 @@ export default function Projects() {
           </summary>
           <div className="description">
             <p>{p.description}</p>
-            <small>{p.status}</small>
+            <small>{p.category} · {p.status}</small>
             <div className="links">
               {Object.entries(destinations).map(
                 ([field, label]) =>
