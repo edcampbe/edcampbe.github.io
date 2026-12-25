@@ -475,6 +475,12 @@ summary small {
 .links a {
   border-bottom: 1px solid var(--hair);
 }
+.project-stage {
+  display: inline-block;
+  margin-left: 0.9em;
+  color: var(--ice);
+  vertical-align: middle;
+}
 #jobs summary {
   grid-template-columns: 22% 35% 1fr auto;
 }

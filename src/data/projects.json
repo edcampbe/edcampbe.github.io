@@ -1,5 +1,29 @@
 [
   {
+    "id": 10,
+    "name": "Izanagi",
+    "category": "AI & Automation",
+    "description": "I built an offline prototype to test how an AI coding agent should handle a failed check. In a simulated task, Izanagi records the failure, tests a repair in a temporary Git repository and stops for human review.",
+    "stack": [
+      "TypeScript",
+      "Node.js",
+      "SQLite"
+    ],
+    "status": "Offline prototype"
+  },
+  {
+    "id": 11,
+    "name": "Atlas",
+    "category": "Backend",
+    "description": "I’m designing a .NET service that tracks changes to infrastructure over time. The first test will replay synthetic inventory updates locally to see whether duplicate or late events can overwrite newer records.",
+    "stack": [
+      "C#",
+      ".NET",
+      "PostgreSQL"
+    ],
+    "status": "Design"
+  },
+  {
     "id": 9,
     "name": "GitHub Pipelines",
     "description": "I built reusable GitHub Actions to test code, scan dependencies and sign container releases. The explorer shows how a sample build fails a check and which lines of YAML control it.",

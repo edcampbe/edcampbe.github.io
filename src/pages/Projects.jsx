@@ -5,6 +5,7 @@ import { Icon } from "../components/Graphics";
 const categories = ["All", ...new Set(projects.map((p) => p.category))];
 
 const destinations = {
+  preview: "Open project preview",
   architecture: "Explore architecture",
   explorer: "Open pipeline explorer",
   simulator: "Open simulator",
@@ -48,12 +49,20 @@ export default function Projects() {
         <details key={p.id}>
           <summary>
             <small>{String(i + 1).padStart(2, "0")}</small>
-            <strong>{p.name}</strong>
+            <strong>
+              {p.name}
+              {!p.feature && (
+                <small className="project-stage"> {p.status}</small>
+              )}
+            </strong>
             <span>{p.stack.join(" · ")}</span>
           </summary>
           <div className="description">
             <p>{p.description}</p>
-            <small>{p.category} · {p.status}</small>
+            <small>
+              {p.category}
+              {p.feature && ` · ${p.status}`}
+            </small>
             <div className="links">
               {Object.entries(destinations).map(
                 ([field, label]) =>
