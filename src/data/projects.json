@@ -1,23 +1,34 @@
 [
   {
-    "id": 4,
-    "name": "Kubernetes Portfolio",
-    "description": "I split my portfolio into five services to learn how Kubernetes routes traffic and how OpenTofu connects deployments to PostgreSQL and Redis.",
+    "id": 10,
+    "name": "Izanagi",
+    "preview": "/izanagi/",
+    "category": "AI & Automation",
+    "description": "I built an offline prototype to test how an AI coding agent should handle a failed check. In a simulated task, Izanagi records the failure, tests a repair in a temporary Git repository and stops for human review.",
     "stack": [
-      "React",
-      "Spring Boot",
+      "TypeScript",
       "Node.js",
-      "Kubernetes",
-      "OpenTofu"
+      "SQLite"
     ],
-    "status": "Local demo",
-    "github": "https://github.com/edcampbe/Portfolio-Kubernetes",
-    "architecture": "https://edcampbe.github.io/Portfolio-Kubernetes/"
+    "status": "Offline prototype"
+  },
+  {
+    "id": 11,
+    "name": "Atlas",
+    "preview": "/atlas/",
+    "category": "Backend",
+    "description": "I’m designing a .NET service that tracks changes to infrastructure over time. The first test will replay synthetic inventory updates locally to see whether duplicate or late events can overwrite newer records.",
+    "stack": [
+      "C#",
+      ".NET",
+      "PostgreSQL"
+    ],
+    "status": "Design"
   },
   {
     "id": 9,
     "name": "GitHub Pipelines",
-    "description": "I built reusable GitHub Actions for testing, security scans and signed container releases. Follow a sample repository through the pipeline to see each check, a failure example and the YAML behind it.",
+    "description": "I built reusable GitHub Actions to test code, scan dependencies and sign container releases. The explorer shows how a sample build fails a check and which lines of YAML control it.",
     "stack": [
       "GitHub Actions",
       "Docker",
@@ -26,92 +37,42 @@
     ],
     "status": "Live",
     "github": "https://github.com/edcampbe/github-pipelines",
-    "explorer": "https://edcampbe.github.io/github-pipelines/"
+    "explorer": "https://edcampbe.github.io/github-pipelines/",
+    "feature": "Pipeline explorer",
+    "category": "Platform"
   },
   {
-    "id": 8,
-    "name": "TL War Board",
-    "description": "A Throne and Liberty guild planner. Search party assignments, highlight roles, and spot open slots or missing Seekers across the roster.",
+    "id": 4,
+    "name": "Kubernetes Portfolio",
+    "description": "I deployed a React frontend and Spring Boot and Node.js services on a local Kubernetes cluster. The interactive map traces a request through the services and shows how Kubernetes recovers from an outage.",
     "stack": [
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "JSON"
-    ],
-    "status": "Live",
-    "demo": "/TL-War-Board/"
-  },
-  {
-    "id": 5,
-    "name": "shinobi-mmo",
-    "description": "I’m designing an original multiplayer RPG where players customize techniques, join villages, and compete for territory. I’m working out the combat rules and balance before choosing an engine.",
-    "stack": [
-      "Game design",
-      "Combat systems",
-      "Balancing"
-    ],
-    "status": "In Progress",
-    "github": ""
-  },
-  {
-    "id": 6,
-    "name": "TL-Theorycrafting",
-    "description": "I built a command-line stat engine for Throne and Liberty. It evaluates gear against a set of rules so players can compare builds and see which stat targets they meet.",
-    "stack": [
-      "TypeScript",
-      "Node.js",
-      "CLI"
-    ],
-    "status": "In Progress",
-    "github": ""
-  },
-  {
-    "id": 1,
-    "name": "AI Stock Screener",
-    "description": "Fundamental + technical stock screener using P/E, RSI, moving averages, and volume trend analysis.",
-    "stack": [
-      "Python",
-      "FastAPI",
-      "PostgreSQL",
-      "React"
-    ],
-    "status": "In Progress",
-    "github": ""
-  },
-  {
-    "id": 2,
-    "name": "Social Betting App",
-    "description": "1v1 and group bets with custom conditions, Venmo/Apple Pay integration, and shareable bet links.",
-    "stack": [
-      "React Native",
+      "React",
       "Spring Boot",
-      "Kafka",
-      "PostgreSQL"
+      "Node.js",
+      "Kubernetes",
+      "OpenTofu"
     ],
-    "status": "In Progress",
-    "github": ""
+    "status": "Interactive model of a local cluster",
+    "github": "https://github.com/edcampbe/Portfolio-Kubernetes",
+    "architecture": "https://edcampbe.github.io/Portfolio-Kubernetes/",
+    "feature": "Cluster explorer",
+    "category": "Platform"
   },
   {
     "id": 3,
-    "name": "MMO Damage Calc API",
-    "description": "Multi-process Python API modeling game damage systems with Technique class hierarchy for Black Desert Online.",
+    "name": "MMO Damage Simulator",
+    "category": "Backend",
+    "description": "Compare gear and skill combinations in Black Desert Online. I built a Python API and a React simulator that runs the calculations in your browser. Shared test cases check that both versions agree.",
     "stack": [
       "Python",
       "FastAPI",
-      "Multiprocessing"
+      "React",
+      "JavaScript"
     ],
-    "status": "In Progress",
-    "github": "https://github.com/edcampbe/mmo-damage-api",
-    "swagger": "https://edcampbe.github.io/mmo-damage-api/swagger/"
-  },
-  {
-    "id": 7,
-    "name": "mmo-damage-ui",
-    "description": "A planned React frontend for the MMO damage calculator. It will let players enter character stats and view damage estimates from mmo-damage-api.",
-    "stack": [
-      "React"
-    ],
-    "status": "Planned",
-    "github": "https://github.com/edcampbe/mmo-damage-ui"
+    "status": "Browser demo",
+    "simulator": "https://edcampbe.github.io/mmo-damage-simulator/",
+    "swagger": "https://edcampbe.github.io/mmo-damage-simulator/swagger/",
+    "feature": "Try a matchup",
+    "github": "https://github.com/edcampbe/mmo-damage-simulator"
   }
 ]
