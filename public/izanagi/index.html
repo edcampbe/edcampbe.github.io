@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore a simulated Izanagi engineering run, from an approved milestone through repair and human review.">
+<title>Izanagi · Software factory preview | Edward Campbell</title>
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="./izanagi.css">
+<script src="./simulator.js" defer></script>
+</head>
+<body id="top">
+<nav class="wrap" aria-label="Main">
+  <a href="#top" class="brand">
+    <svg aria-hidden="true" viewBox="0 0 40 40" fill="currentColor">
+      <circle cx="20" cy="20" r="19" fill="#b73f27"/>
+      <path fill="#fff8e6" d="M5 10Q20 13 35 10l-2 4H7zm4 7h22v3H9zm3-3h4l-2 17h-4zm12 0h4l2 17h-4zm-5 0h2v4h-2z"/>
+    </svg>Izanagi
+  </a>
+  <div class="links">
+    <a href="/projects/">← All projects</a>
+    <a class="section-link" href="#run">Simulator</a>
+    <a class="section-link" href="#roadmap">Roadmap</a>
+    <span class="tag">Offline preview</span>
+  </div>
+</nav>
+<header class="hero">
+  <div class="intro wrap">
+    <div class="eyebrow">Software factory &nbsp;/&nbsp; Product preview</div>
+    <h1>From milestone to<br><em>review-ready code.</em></h1>
+    <p>In this walkthrough, GPT plans the work and Claude supervises the team. Izanagi checks every change. You decide what merges.</p>
+    <a class="primary" href="#run">Explore a run <span aria-hidden="true">↓</span></a>
+  </div>
+  <svg class="landscape" viewBox="0 0 840 520" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+    <defs>
+      <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".31" stop-color="white"/></linearGradient>
+      <mask id="edge"><rect width="840" height="520" fill="url(#fade)"/></mask>
+      <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#527e7b"/><stop offset=".96" stop-color="#e8e8d9"/></linearGradient>
+      <linearGradient id="water" x2="0" y2="1"><stop stop-color="#e0e5d7"/><stop offset="1" stop-color="#96b7ae"/></linearGradient>
+      <linearGradient id="grain" x2="0" y2="1">
+        <stop stop-color="white" stop-opacity="0"/>
+        <stop offset=".28" stop-color="white"/>
+      </linearGradient>
+      <mask id="sky"><rect width="840" height="520" fill="url(#grain)"/></mask>
+      <filter id="paper">
+        <feTurbulence type="fractalNoise" baseFrequency=".66" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <path id="pine" d="M0 0l-3-1 2-38-9 10-8-3 6-2-12-1 9-6 6-11-9 5-4-3 12-9 7-11-12 5 6-9-4 2 9-10-4 1 8-20 8 21-4-2 9 12-8-4 11 13-12-7 6 14 12 7-8 1-9-5 7 13 14 7-14-1 3 5-13-8z"/>
+      <path id="gull" d="M0 0q10-2 17 7Q26-6 40-6Q25-2 17 12Q11 3 0 0"/>
+      <g id="grove">
+        <use href="#pine" transform="translate(7) scale(.36)"/>
+        <use href="#pine" transform="translate(19) scale(.56)"/>
+        <use href="#pine" transform="translate(36) scale(.76)"/>
+        <use href="#pine" transform="translate(52) scale(.42)"/>
+        <use href="#pine" transform="translate(66) scale(.6)"/>
+        <use href="#pine" transform="translate(83) scale(.39)"/>
+      </g>
+    </defs>
+    <g mask="url(#edge)">
+      <circle fill="#d45838" cx="602" cy="163" r="101"/>
+      <g fill="#f8f6ee" opacity=".85">
+        <path d="M488 121h88l-32 4h-80zm140 42h62l16-4h98l-24 6H630zm-32 9h144l-60 4h-70z"/>
+      </g>
+      <g fill="#294846">
+        <use href="#gull" transform="translate(259 128) rotate(9) scale(.72)"/>
+        <use href="#gull" transform="translate(315 107) scale(.52)"/>
+        <use href="#gull" transform="translate(338 136) rotate(-8) scale(.4)"/>
+      </g>
+      <path fill="#ccd7c8" d="M0 312l190-29 91-34 68 27 139-29 103-14 50 6 76-29 21 4 102-45v213H0z"/>
+      <path fill="url(#mist)" d="M60 333l105-34 62-32 34-11 48-30 39-26 45-40 29-31 12-2 12 3 16-1 30 34 23 16 12 14 43 31 79 39 64 19 101 58-44 40H60z"/>
+      <path fill="#f8f6ee" d="M313 224l35-24 45-40 29-31 12-2 12 3 16-1 30 34 23 16 12 14 43 31-37-17-52-45 24 34-30-23-7 3 22 41-35-46-6 5-5-16-13 38-2-26-28 40 15-39-54 56 26-39-37 27 50-57z"/>
+      <path fill="#54827d" opacity=".56" d="M181 316l108-56 60-42-35 32 55-29-16 21 41-31-38 45-75 46 39-43zm265-126 30 49 65 48-49-48 25 8 45 29-26-33 110 48 72 39-230-18-36-72z"/>
+      <path fill="#f8f6ee" opacity=".55" d="M44 290h366l-32 6H91zm273 16h211l-42 5H233zm229-50h255l-125 8H525z"/>
+      <path fill="#749992" d="M0 300l87 9 46-14 24 6 36-11 109 39 90 27H0zm389 54 80-29 45-7 35-20 24-3 47-26 39-3 87-32 38 8 56-22v146z"/>
+      <path fill="#406e6a" d="M410 362l99-22 42-2 64-27 62-8 50-32 31-4 82-43v158z"/>
+      <g fill="#28544f">
+        <use href="#grove" transform="translate(599 340) scale(.56)"/>
+        <use href="#grove" transform="translate(640 320) scale(.7)"/>
+        <use href="#grove" transform="translate(690 311) scale(.88)"/>
+        <use href="#grove" transform="translate(762 295) scale(1.18)"/>
+        <path d="M492 367l80-20 89-36 46-14 43-9 90-26v120z"/>
+      </g>
+      <path fill="url(#water)" d="M0 359h840v161H0z"/>
+      <path fill="#fbefcf" opacity=".85" d="M481 363h208l-144 7 109 3-123 4 147 6-150 5 129 5-113 5 123 8-188 1 123-8-147-6 108-8-84-11 97-5z"/>
+      <g fill="none" stroke="#f8f6ee" stroke-width="2" opacity=".83">
+        <path d="M100 363h250m67 6H270m74 9h100m-28 8H231m220 20H320m76 24h92m107-43h154m-38 16h76M300 455h150"/>
+        <path d="M126 390h172m81 10h67m-233 9h129m168 14h178m-121 8h-51m41 12H367m-90 30h92m164-8h193m-430 28h212"/>
+      </g>
+      <path fill="#274f4c" d="M0 299l163 26 49 18 74 21 26 12H0z"/>
+      <g fill="#274f4c">
+        <use href="#grove" transform="translate(133 352) scale(.73)"/>
+        <use href="#grove" transform="translate(187 365) scale(.63)"/>
+        <use href="#grove" transform="translate(226 370) scale(.44)"/>
+      </g>
+      <!-- Gate and its reflection on the lake -->
+      <path fill="#4b6860" opacity=".52" d="M427 410h19l6 27-18 3zm8 36h17l-4 17-14 2zm-3 28h12l-7 40zm136-64h20l-5 33h-17zm-4 40h21l-11 19h-14zm0 26h17l-14 38z"/>
+      <g fill="#132f30">
+        <path d="M443 236h17l-15 173h-21zm111 0h17l18 173h-21z"/>
+        <path fill="#a43b24" d="M444 236h10l-14 153h-13zm111 0h10l16 153h-12z"/>
+        <path d="M416 271h182v13H416zm83-33h16v36h-16z"/>
+        <path d="M398 217q108 20 218 0l-6 14q-100 16-206 0z"/>
+        <path fill="#aa4028" d="M409 232q98 14 196 0l-5 11H414zm6 39h183v6H415z"/>
+        <path d="M423 398h24v12h-24zm143 0h25v12h-25zM406 410h64l-37 4zm144 0h64l-34 4z"/>
+      </g>
+      <g fill="#143b39">
+        <use href="#grove" transform="translate(633 435) scale(1.22)"/>
+        <use href="#grove" transform="translate(697 410) scale(1.56)"/>
+        <use href="#pine" transform="translate(804 416) scale(2.8)"/>
+        <path d="M426 520l54-21 33-5 44-21 45-12 43-33 36-14 39-34 58-5 62-35v180z"/>
+      </g>
+      <path fill="#0d2e30" d="M531 520l133-43 45-9 28-21 44-9 59-39v121z"/>
+      <rect width="840" height="520" opacity=".16" mask="url(#sky)" filter="url(#paper)" style="mix-blend-mode:multiply"/>
+    </g>
+  </svg>
+</header>
+<main class="wrap">
+  <section id="run" aria-labelledby="simulator">
+    <div class="row head">
+      <div>
+        <div class="eyebrow">01 / Run simulator</div>
+        <h2 id="simulator">Inside a milestone</h2>
+      </div>
+      <div class="switch" role="group" aria-label="Choose scenario">
+        <button data-case="repair" aria-pressed="true">Repair loop</button>
+        <button data-case="quota" aria-pressed="false">Quota warning</button>
+        <button data-case="stale" aria-pressed="false">Changed head</button>
+      </div>
+    </div>
+    <div class="case">
+      <div class="row mission">
+        <strong>Fix duplicate rows in CSV exports</strong>
+        <span class="stamp">Simulated run &nbsp; / &nbsp; $0 extra spend</span>
+      </div>
+      <noscript>Enable JavaScript to explore the sample run. All data stays in this page.</noscript>
+      <div class="panel">
+        <div id="steps" role="group" aria-label="Milestone stages"></div>
+        <div class="story">
+          <div class="row">
+            <span class="label" id="role"></span>
+            <span class="stamp" id="count"></span>
+          </div>
+          <h3 id="title" aria-live="polite" aria-atomic="true"></h3>
+          <p id="summary"></p>
+          <pre id="trace" aria-label="Sample evidence"></pre>
+          <div class="row controls">
+            <button id="back">← Back</button>
+            <button id="next" class="primary">Next step</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="note">This walkthrough uses fictional events. It never calls a model, edits files, opens a PR or changes a running factory.</p>
+  </section>
+  <section id="roadmap" aria-labelledby="plan">
+    <div class="eyebrow">02 / Roadmap</div>
+    <h2 id="plan">Building the factory</h2>
+    <p class="lede"><strong>Today · Offline pilot.</strong> The CLI repairs one built-in exercise and stops at a simulated PR. Live calls are disabled. The ten planned phases below lead toward a Level 5 factory that proposes improvements while people retain merge authority.</p>
+    <ol class="phases" start="11">
+      <li><b>11</b><div><strong>Independent core</strong><p>Keep pstack optional and separate model choices from engineering roles.</p></div></li>
+      <li><b>12</b><div><strong>Skills and playbooks</strong><p>Compose versioned skills into repeatable workflows with clear exit criteria.</p></div></li>
+      <li><b>13</b><div><strong>Delegation and swarms</strong><p>Test parallel tasks offline with isolated writers, durable stops and recovery.</p></div></li>
+      <li><b>14</b><div><strong>Subscription controls</strong><p>Keep live work disabled unless included usage is guaranteed. Pause all runs on uncertainty.</p></div></li>
+      <li><b>15</b><div><strong>Independent review</strong><p>Compare findings across models and escalate unresolved disagreements.</p></div></li>
+      <li><b>16</b><div><strong>Memory and recovery</strong><p>Resume from recorded evidence without repeating external actions.</p></div></li>
+      <li><b>17</b><div><strong>Closed-loop delivery</strong><p>Take an approved milestone through repairs to a verified PR for a human.</p></div></li>
+      <li><b>18</b><div><strong>Workflow evaluation</strong><p>Compare proposed improvements against a fixed baseline before human approval.</p></div></li>
+      <li><b>19</b><div><strong>Observability</strong><p>Inspect activity, checks and stop conditions in a dashboard.</p></div></li>
+      <li><b>20</b><div><strong>Multiple repositories</strong><p>Coordinate dependent changes while keeping approvals separate.</p></div></li>
+    </ol>
+  </section>
+</main>
+<footer class="wrap"><a href="/projects/">← All projects</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore Atlas, Edward Campbell’s proposed infrastructure inventory service. Replay four reports to see why a late update should never undo a retirement.">
+<title>Atlas · Infrastructure inventory | Edward Campbell</title>
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="./atlas.css">
+<script src="./replay.js" defer></script>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Site">
+<a href="/projects/">← All projects</a>
+<a href="/" class="author">Edward Campbell</a>
+</nav></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="title">
+<div><div class="label phase">Design study</div>
+<h1 id="title">Atlas</h1>
+<p class="lead">An inventory service that keeps track of infrastructure as it changes, even when reports arrive out of order.</p>
+</div>
+<svg class="map" viewBox="0 0 480 270" fill="none" aria-hidden="true">
+<defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#aac0e4" opacity=".46"/></pattern>
+<radialGradient id="fade"><stop offset=".55" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="soft"><ellipse cx="240" cy="135" rx="240" ry="135" fill="url(#fade)"/></mask>
+<path id="ring" d="M-74 -14C-74 -52 -34 -48 -8 -66S45 -88 65 -52S109 -26 85 10S60 29 41 58S-16 62 -30 41S-74 25 -74 -14Z"/>
+</defs>
+<g mask="url(#soft)"><path fill="url(#grid)" d="M0 0H480V270H0Z"/>
+<g stroke="#608de3" opacity=".58" stroke-width="1" transform="translate(282 116)">
+<use href="#ring" transform="rotate(0) scale(0.180)"/>
+<use href="#ring" transform="rotate(2) scale(0.296)"/>
+<use href="#ring" transform="rotate(4) scale(0.412)"/>
+<use href="#ring" transform="rotate(6) scale(0.528)"/>
+<use href="#ring" transform="rotate(8) scale(0.644)"/>
+<use href="#ring" transform="rotate(10) scale(0.760)"/>
+<use href="#ring" transform="rotate(12) scale(0.876)"/>
+<use href="#ring" transform="rotate(14) scale(0.992)"/>
+<use href="#ring" transform="rotate(16) scale(1.108)"/>
+<use href="#ring" transform="rotate(18) scale(1.224)"/>
+<use href="#ring" transform="rotate(20) scale(1.340)"/>
+<use href="#ring" transform="rotate(22) scale(1.456)"/>
+<use href="#ring" transform="rotate(24) scale(1.572)"/>
+<use href="#ring" transform="rotate(26) scale(1.688)"/>
+<use href="#ring" transform="rotate(28) scale(1.804)"/>
+<use href="#ring" transform="rotate(30) scale(1.920)"/>
+<use href="#ring" transform="rotate(32) scale(2.036)"/>
+<use href="#ring" transform="rotate(34) scale(2.152)"/>
+<use href="#ring" transform="rotate(36) scale(2.268)"/>
+<use href="#ring" transform="rotate(38) scale(2.384)"/>
+</g></g>
+<path d="M91 183L172 103 281 116 365 58" stroke="#164fc2" stroke-width="2" stroke-dasharray="5 5"/>
+<g stroke="#164fc2" stroke-width="3" fill="white"><circle cx="91" cy="183" r="6"/><circle cx="172" cy="103" r="6"/><circle cx="365" cy="58" r="6"/></g>
+<circle cx="281" cy="116" r="19" stroke="#164fc2" fill="#dfeaff"/><circle cx="281" cy="116" r="9" fill="#164fc2"/>
+<path d="M281 137V192H311" stroke="#164fc2"/>
+<rect x="311" y="177" width="94" height="30" rx="4" fill="#12306b"/>
+<text x="358" y="197" text-anchor="middle" font-family="monospace" font-size="14" fill="white">edge-07</text>
+</svg>
+</section>
+<section aria-labelledby="question" class="walk">
+<div class="label">01 / Interactive example</div>
+<h2 id="question">Is this server still running?</h2>
+<p>A collector sends four reports about <code>edge-07</code>. Each report has a revision number assigned at the source. Step through them in arrival order and watch which one Atlas keeps as current.</p>
+<div class="lab">
+<div class="inputs">
+<div class="bar"><h3>Incoming reports</h3><span class="tag">Synthetic data</span></div>
+<div class="cols label"><span>Arrival</span><span>Observed</span><span>Rev.</span><span>State</span></div>
+<div id="events" aria-label="Select a delivery"></div>
+<noscript>Revision 41 reports running. Revision 43 retires the server. A retry of 43 and a delayed revision 42 leave it retired. Enable JavaScript to step through the example.</noscript>
+</div>
+<div class="result" aria-live="polite" aria-atomic="true">
+<div class="bar label">Current record <span id="rev"></span></div>
+<div id="state">edge-07</div>
+<div id="counts"></div>
+<div class="reason"><strong id="decision"></strong><p id="why"></p></div>
+</div>
+<div class="controls"><span id="progress" class="label"></span><button id="prev" disabled>← Back</button><button id="next">Next report →</button></div>
+</div>
+<p class="caption">This simulation runs in your browser. It uses four invented reports and makes no calls to a live inventory service.</p>
+</section>
+<section class="design" aria-labelledby="arch">
+<div class="label">02 / Proposed architecture</div>
+<h2 id="arch">One service, two views of the data</h2>
+<p>I’m designing Atlas to run on a laptop. A single ASP.NET Core application handles updates and queries. A local PostgreSQL database stores both the evidence and the current answer.</p>
+<div class="flow">
+<article><div class="label">01 / Receive</div><h3>Validate the report</h3><p>Check the source, asset ID and revision. If a retry changes the contents of an existing revision, reject it as a conflict.</p></article>
+<article><div class="label">02 / Record</div><h3>Keep the history</h3><p>Save each distinct snapshot once. A late observation can explain a gap in the timeline, even if it no longer describes the server.</p></article>
+<article><div class="label">03 / Resolve</div><h3>Point to the latest</h3><p>Move the current pointer only for a higher revision. Commit both writes together so a crash can’t leave them out of sync.</p></article>
+</div>
+</section>
+<section class="proof" aria-labelledby="test"><div class="label">03 / First acceptance test</div>
+<h2 id="test">Four deliveries, 24 possible orders</h2>
+<p>I’ll replay all 24 arrangements against a fresh database, counting the retry as a separate delivery. Every run should finish with three unique snapshots and one retired server at revision 43.</p>
+<p>This rule depends on one source issuing increasing revisions and sending complete snapshots. If two collectors disagree about the same machine, Atlas needs a separate rule for deciding which source to trust.</p></section>
+</main>
+<footer class="wrap"><a href="/projects/">← All projects</a><a href="#title">Back to top ↑</a></footer>
+</body></html>
