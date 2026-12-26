@@ -102,6 +102,28 @@ export function Wordmark() {
   );
 }
 const illustrations = {
+  10: (
+    <g strokeLinejoin="round">
+      <circle cx="37" cy="37" r="29" fill="#458ada33" />
+      <path fill="#68c6ff55" d="M10 19Q37 25 64 19L60 25Q37 30 14 25Z" />
+      <path d="M16 34H58M37 27V34M24 27L20 58H25L29 28M50 27L54 58H49L45 28" />
+      <path d="M29 46L35 52L45 41" strokeWidth="3" />
+    </g>
+  ),
+  11: (
+    <g strokeLinejoin="round">
+      <path fill="#458ada33" d="M6 19L26 11L48 19L68 11V57L48 65L26 57L6 65Z" />
+      <path d="M26 11V57M48 19V65" />
+      <path strokeDasharray="3 3" d="M15 50L34 30L48 41L59 25" />
+      <g fill="#458ada">
+        <circle cx="15" cy="50" r="4" />
+        <circle cx="34" cy="30" r="4" />
+        <circle cx="48" cy="41" r="7" />
+        <circle cx="59" cy="25" r="4" />
+      </g>
+      <circle cx="48" cy="41" r="2" fill="#a3dfff" />
+    </g>
+  ),
   4: (
     <g>
       <path d="M36 8 65 24 36 40 7 24Z M7 24V53L36 69 65 53V24M36 40V69 M7 53 36 37 65 53 M36 8V37" />

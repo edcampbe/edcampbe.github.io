@@ -4,7 +4,7 @@ import data from "../data/resume.json";
 import { Icon, Wordmark, DemoArt } from "../components/Graphics";
 import CertificationBadges from "../components/CertificationBadges";
 
-const demos = projects.filter((p) => p.feature);
+const demos = projects.filter((p) => p.demo);
 
 function Featured() {
   const [index, setIndex] = useState(0);
@@ -33,14 +33,14 @@ function Featured() {
       <a
         id="featured"
         aria-live="polite"
-        href={p.architecture || p.explorer || p.simulator}
+        href={p.demo}
         target="_blank"
         rel="noopener noreferrer"
       >
         <DemoArt id={p.id} />
         <span>
-          {p.feature}
-          <small>{p.name}</small>
+          {p.name}
+          <small>{p.feature || p.status}</small>
         </span>
         <Icon up />
       </a>

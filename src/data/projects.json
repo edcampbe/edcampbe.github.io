@@ -2,7 +2,6 @@
   {
     "id": 10,
     "name": "Izanagi",
-    "preview": "/izanagi/",
     "category": "AI & Automation",
     "description": "I built an offline prototype to test how an AI coding agent should handle a failed check. In a simulated task, Izanagi records the failure, tests a repair in a temporary Git repository and stops for human review.",
     "stack": [
@@ -10,12 +9,13 @@
       "Node.js",
       "SQLite"
     ],
-    "status": "Offline prototype"
+    "status": "Offline prototype",
+    "demo": "/izanagi/",
+    "action": "Explore the software factory"
   },
   {
     "id": 11,
     "name": "Atlas",
-    "preview": "/atlas/",
     "category": "Backend",
     "description": "I’m designing a .NET service that tracks changes to infrastructure over time. The first test will replay synthetic inventory updates locally to see whether duplicate or late events can overwrite newer records.",
     "stack": [
@@ -23,7 +23,9 @@
       ".NET",
       "PostgreSQL"
     ],
-    "status": "Design"
+    "status": "Design",
+    "demo": "/atlas/",
+    "action": "Simulate inventory updates"
   },
   {
     "id": 9,
@@ -37,9 +39,10 @@
     ],
     "status": "Live",
     "github": "https://github.com/edcampbe/github-pipelines",
-    "explorer": "https://edcampbe.github.io/github-pipelines/",
     "feature": "Pipeline explorer",
-    "category": "Platform"
+    "category": "Platform",
+    "demo": "https://edcampbe.github.io/github-pipelines/",
+    "action": "Explore CI/CD pipelines"
   },
   {
     "id": 4,
@@ -54,9 +57,10 @@
     ],
     "status": "Interactive model of a local cluster",
     "github": "https://github.com/edcampbe/Portfolio-Kubernetes",
-    "architecture": "https://edcampbe.github.io/Portfolio-Kubernetes/",
     "feature": "Cluster explorer",
-    "category": "Platform"
+    "category": "Platform",
+    "demo": "https://edcampbe.github.io/Portfolio-Kubernetes/",
+    "action": "Explore cluster architecture"
   },
   {
     "id": 3,
@@ -70,9 +74,10 @@
       "JavaScript"
     ],
     "status": "Browser demo",
-    "simulator": "https://edcampbe.github.io/mmo-damage-simulator/",
     "swagger": "https://edcampbe.github.io/mmo-damage-simulator/swagger/",
     "feature": "Try a matchup",
-    "github": "https://github.com/edcampbe/mmo-damage-simulator"
+    "github": "https://github.com/edcampbe/mmo-damage-simulator",
+    "demo": "https://edcampbe.github.io/mmo-damage-simulator/",
+    "action": "Launch simulator"
   }
 ]

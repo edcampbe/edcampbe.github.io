@@ -5,10 +5,6 @@ import { Icon } from "../components/Graphics";
 const categories = ["All", ...new Set(projects.map((p) => p.category))];
 
 const destinations = {
-  preview: "Open project preview",
-  architecture: "Explore architecture",
-  explorer: "Open pipeline explorer",
-  simulator: "Open simulator",
   swagger: "Open Swagger UI",
   github: "View repository",
 };
@@ -64,6 +60,11 @@ export default function Projects() {
               {p.feature && ` · ${p.status}`}
             </small>
             <div className="links">
+              {p.demo && (
+                <a href={p.demo} target="_blank" rel="noopener noreferrer">
+                  {p.action} <Icon up />
+                </a>
+              )}
               {Object.entries(destinations).map(
                 ([field, label]) =>
                   p[field] && (
