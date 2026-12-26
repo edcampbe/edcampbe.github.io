@@ -2,6 +2,7 @@
   {
     "id": 10,
     "name": "Izanagi",
+    "preview": "/izanagi/",
     "category": "AI & Automation",
     "description": "I built an offline prototype to test how an AI coding agent should handle a failed check. In a simulated task, Izanagi records the failure, tests a repair in a temporary Git repository and stops for human review.",
     "stack": [
