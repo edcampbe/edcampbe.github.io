@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore Atlas, Edward Campbell’s proposed infrastructure inventory service. Replay four reports to see why a late update should never undo a retirement.">
+<meta name="description" content="Atlas helps teams track which servers are running, which have been retired and what changed. Try four reports to see how it handles late updates.">
 <title>Atlas · Infrastructure inventory | Edward Campbell</title>
 <link rel="icon" href="/favicon.svg">
 <link rel="stylesheet" href="./atlas.css">
@@ -18,7 +18,8 @@
 <section class="hero" aria-labelledby="title">
 <div><div class="label phase">Design study</div>
 <h1 id="title">Atlas</h1>
-<p class="lead">An inventory service that keeps track of infrastructure as it changes, even when reports arrive out of order.</p>
+<p class="lead">Atlas helps teams see which servers are running, which they’ve retired and what changed along the way.</p>
+<p>A company’s infrastructure inventory is a list of the technology it uses, from servers to databases. Atlas is designed to keep that list accurate even when updates arrive late or twice.</p>
 </div>
 <svg class="map" viewBox="0 0 480 270" fill="none" aria-hidden="true">
 <defs>
@@ -61,7 +62,8 @@
 <section aria-labelledby="question" class="walk">
 <div class="label">01 / Interactive example</div>
 <h2 id="question">Is this server still running?</h2>
-<p>A collector sends four reports about <code>edge-07</code>. Each report has a revision number assigned at the source. Step through them in arrival order and watch which one Atlas keeps as current.</p>
+<p>Imagine your team moves an online store to a new server. At 9:12 you retire the old one, <code>edge-07</code>. Then a delayed report from 9:06 says it’s still running. If the inventory lists it as active again, someone on the next shift might try to send the store’s next update to a machine that’s gone.</p>
+<p>Each report gets a number called a <strong>revision</strong> when it’s created. Higher numbers mean newer reports. Step through the four deliveries below to see how Atlas keeps the older report in the server’s history while showing the latest known status.</p>
 <div class="lab">
 <div class="inputs">
 <div class="bar"><h3>Incoming reports</h3><span class="tag">Synthetic data</span></div>

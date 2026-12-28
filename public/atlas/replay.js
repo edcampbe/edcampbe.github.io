@@ -46,10 +46,10 @@ function replay(deliveries) {
 const get = id => document.getElementById(id)
 let index = 0
 const notes = [
-  ["First observation", "Revision 41 establishes the starting state. The server is running."],
-  ["Retirement recorded", "Revision 43 is newer than 41. It contains a full snapshot, so Atlas can accept it before 42 arrives."],
-  ["Duplicate ignored", "The collector retried revision 43. Its contents match the original, so the history stays at two snapshots."],
-  ["Late report saved", "Revision 42 fills a gap in history. Its running state predates the retirement at 43, so the server stays retired."]
+  ["First report", "At 9:00 the old server is still running. Atlas adds it to the inventory."],
+  ["Retirement recorded", "Report 43 says the team retired the server at 9:12. It gives the full status, so Atlas can update the inventory without waiting for report 42."],
+  ["Duplicate ignored", "The same retirement report arrived twice. Atlas already saved it, so the server’s history still has just two entries."],
+  ["Late report saved", "Report 42 tells us the server was running at 9:06. Atlas saves that detail in the history. Report 43 is newer, so the next shift sees the server as retired."]
 ]
 const rows = reports.map((report, i) => {
   const row = document.createElement("button")
