@@ -13,6 +13,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: Refresh the portfolio PDF on main
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ secrets.RESUME_ACTIONS_READ }}
+        run: |
+          if [ -n "$GH_TOKEN" ]; then
+            node scripts/pull-resume.mjs
+          else
+            echo "Using the reviewed PDF in public/"
+          fi
       - uses: actions/setup-node@v7
         with:
           node-version: 22

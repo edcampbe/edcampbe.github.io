@@ -83,6 +83,9 @@ export default function About() {
                 >
                   <Icon name="gh" /> GitHub
                 </a>
+                <a href="/Edward_Campbell_Software_Engineer.pdf" download>
+                  Download résumé (PDF)
+                </a>
               </div>
             </div>
           </div>
