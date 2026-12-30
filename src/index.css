@@ -270,6 +270,7 @@ nav a[aria-current="page"]:after {
   text-wrap: pretty;
 }
 .buttons {
+  flex-wrap: wrap;
   gap: 15px;
   margin-top: clamp(22px, 2.1vw, 38px);
 }
