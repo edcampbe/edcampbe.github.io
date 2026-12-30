@@ -12,8 +12,8 @@ Set `demo` and `action` in [projects.json](src/data/projects.json) for the publi
 
 Under Settings → Pages choose GitHub Actions. Each push to main builds and deploys dist. The workflow can also be run manually from Actions.
 
-### Résumé download
+### Resume download
 
 The homepage serves a same-origin PDF from `public/`. To refresh it locally, sign in with GitHub CLI and run `node scripts/pull-resume.mjs`. Review the PDF before committing. The script selects only the dedicated portfolio artifact from the latest successful main build. An explicit run ID can be used to preview a candidate locally.
 
-For a refresh on each main deployment, set the Actions secret `RESUME_ACTIONS_READ` to a fine-grained token scoped to the résumé repository with Actions read access only. With no secret, Pages serves the checked-in copy. With a secret, a failed fetch stops deployment and the previous site stays live. Changes in the source repository alone do not trigger a Pages build. Run **Publish portfolio** on main to refresh between pushes.
+For a refresh on each main deployment, set the Actions secret `RESUME_ACTIONS_READ` to a fine-grained token scoped to the resume repository with Actions read access only. With no secret, Pages serves the checked-in copy. With a secret, a failed fetch stops deployment and the previous site stays live. Changes in the source repository alone do not trigger a Pages build. Run **Publish portfolio** on main to refresh between pushes.

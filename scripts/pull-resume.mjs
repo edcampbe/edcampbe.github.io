@@ -15,14 +15,14 @@ function gh(...args) {
 // A local reviewer can specify a candidate run before the source PR merges.
 const run = argv[2] ?? gh("list", "--workflow", "build.yml", "--branch", "main",
   "--status", "success", "--limit", "1", "--json", "databaseId", "--jq", ".[0].databaseId");
-if (!/^\d+$/.test(run)) throw new Error("No successful résumé build found");
+if (!/^\d+$/.test(run)) throw new Error("No successful resume build found");
 
 const temp = mkdtempSync(join(tmpdir(), "portfolio-resume-"));
 try {
   gh("download", run, "--name", "portfolio-software-engineer", "--dir", temp);
   const pdf = readFileSync(join(temp, file));
   if (pdf.subarray(0, 5).toString() !== "%PDF-" || !pdf.includes("%%EOF")) {
-    throw new Error("Invalid résumé PDF");
+    throw new Error("Invalid resume PDF");
   }
   writeFileSync(new URL("../public/" + file, import.meta.url), pdf);
 } finally {
